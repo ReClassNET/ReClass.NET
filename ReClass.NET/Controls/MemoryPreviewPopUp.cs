@@ -5,12 +5,12 @@ using System.Diagnostics.Contracts;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
-using ReClassNET.Extensions;
-using ReClassNET.Memory;
-using ReClassNET.Nodes;
-using ReClassNET.UI;
+using fartclassNET.Extensions;
+using fartclassNET.Memory;
+using fartclassNET.Nodes;
+using fartclassNET.UI;
 
-namespace ReClassNET.Controls
+namespace fartclassNET.Controls
 {
 	[ToolboxItem(false)]
 	public class MemoryPreviewPopUp : ToolStripDropDown
@@ -57,7 +57,7 @@ namespace ReClassNET.Controls
 				BaseHexNode CreateNode(int index)
 				{
 					return new
-#if RECLASSNET64
+#if fartclassNET64
 					Hex64Node
 #else
 					Hex32Node

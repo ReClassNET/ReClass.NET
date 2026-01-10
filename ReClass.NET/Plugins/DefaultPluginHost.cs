@@ -1,10 +1,10 @@
 using System.Diagnostics.Contracts;
 using System.Resources;
-using ReClassNET.Forms;
-using ReClassNET.Logger;
-using ReClassNET.Memory;
+using fartclassNET.Forms;
+using fartclassNET.Logger;
+using fartclassNET.Memory;
 
-namespace ReClassNET.Plugins
+namespace fartclassNET.Plugins
 {
 	internal sealed class DefaultPluginHost : IPluginHost
 	{

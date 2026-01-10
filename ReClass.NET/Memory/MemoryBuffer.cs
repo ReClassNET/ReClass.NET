@@ -1,10 +1,10 @@
 using System;
 using System.Diagnostics.Contracts;
 using System.Text;
-using ReClassNET.Extensions;
-using ReClassNET.Util.Conversion;
+using fartclassNET.Extensions;
+using fartclassNET.Util.Conversion;
 
-namespace ReClassNET.Memory
+namespace fartclassNET.Memory
 {
 	public class MemoryBuffer
 	{
@@ -291,7 +291,7 @@ namespace ReClassNET.Memory
 		{
 			Contract.Requires(offset >= 0);
 
-#if RECLASSNET64
+#if fartclassNET64
 			return (IntPtr)ReadInt64(offset);
 #else
 			return (IntPtr)ReadInt32(offset);
@@ -305,7 +305,7 @@ namespace ReClassNET.Memory
 		{
 			Contract.Requires(offset >= 0);
 
-#if RECLASSNET64
+#if fartclassNET64
 			return (UIntPtr)ReadUInt64(offset);
 #else
 			return (UIntPtr)ReadUInt32(offset);

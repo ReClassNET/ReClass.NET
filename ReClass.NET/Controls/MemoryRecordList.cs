@@ -4,12 +4,12 @@ using System.Diagnostics.Contracts;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
-using ReClassNET.Extensions;
-using ReClassNET.Memory;
-using ReClassNET.MemoryScanner;
-using ReClassNET.UI;
+using fartclassNET.Extensions;
+using fartclassNET.Memory;
+using fartclassNET.MemoryScanner;
+using fartclassNET.UI;
 
-namespace ReClassNET.Controls
+namespace fartclassNET.Controls
 {
 	public delegate void MemorySearchResultControlResultDoubleClickEventHandler(object sender, MemoryRecord record);
 

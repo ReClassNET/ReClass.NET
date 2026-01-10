@@ -1,6 +1,6 @@
-﻿using System;
+using System;
 
-namespace ReClassNET.AddressParser
+namespace fartclassNET.AddressParser
 {
 	public class ParseException : Exception
 	{

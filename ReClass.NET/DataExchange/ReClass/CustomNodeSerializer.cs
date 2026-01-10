@@ -1,12 +1,12 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Linq;
 using System.Xml.Linq;
-using ReClassNET.Logger;
-using ReClassNET.Nodes;
+using fartclassNET.Logger;
+using fartclassNET.Nodes;
 
-namespace ReClassNET.DataExchange.ReClass
+namespace fartclassNET.DataExchange.fartclass
 {
 	public delegate BaseNode CreateNodeFromElementHandler(XElement element, BaseNode parent, ILogger logger);
 	public delegate XElement CreateElementFromNodeHandler(BaseNode node, ILogger logger);

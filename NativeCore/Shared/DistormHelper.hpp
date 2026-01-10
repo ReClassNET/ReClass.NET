@@ -1,6 +1,6 @@
 #pragma once
 
-#include "../ReClassNET_Plugin.hpp"
+#include "../fartclassNET_Plugin.hpp"
 
 typedef bool(RC_CallConv EnumerateInstructionCallback)(InstructionData* data);
 

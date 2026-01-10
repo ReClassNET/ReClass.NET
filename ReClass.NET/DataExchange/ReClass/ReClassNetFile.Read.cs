@@ -5,15 +5,15 @@ using System.IO;
 using System.IO.Compression;
 using System.Linq;
 using System.Xml.Linq;
-using ReClassNET.DataExchange.ReClass.Legacy;
-using ReClassNET.Extensions;
-using ReClassNET.Logger;
-using ReClassNET.Nodes;
-using ReClassNET.Project;
+using fartclassNET.DataExchange.fartclass.Legacy;
+using fartclassNET.Extensions;
+using fartclassNET.Logger;
+using fartclassNET.Nodes;
+using fartclassNET.Project;
 
-namespace ReClassNET.DataExchange.ReClass
+namespace fartclassNET.DataExchange.fartclass
 {
-	public partial class ReClassNetFile
+	public partial class fartclassNetFile
 	{
 		public void Load(string filePath, ILogger logger)
 		{
@@ -312,16 +312,16 @@ namespace ReClassNET.DataExchange.ReClass
 					? new Guid(Convert.FromBase64String(raw))
 					: Guid.Parse(raw);
 
-		public static Tuple<List<ClassNode>, List<BaseNode>> DeserializeNodesFromStream(Stream input, ReClassNetProject templateProject, ILogger logger)
+		public static Tuple<List<ClassNode>, List<BaseNode>> DeserializeNodesFromStream(Stream input, fartclassNetProject templateProject, ILogger logger)
 		{
 			Contract.Requires(input != null);
 			Contract.Requires(logger != null);
 			Contract.Ensures(Contract.Result<Tuple<List<ClassNode>, List<BaseNode>>>() != null);
 
-			using var project = new ReClassNetProject();
+			using var project = new fartclassNetProject();
 			templateProject?.Classes.ForEach(project.AddClass);
 
-			var file = new ReClassNetFile(project);
+			var file = new fartclassNetFile(project);
 			file.Load(input, logger);
 
 			var classes = project.Classes

@@ -1,12 +1,12 @@
-﻿using System;
+using System;
 using System.IO;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
-using ReClassNET.Extensions;
-using ReClassNET.Native;
-using ReClassNET.Util;
+using fartclassNET.Extensions;
+using fartclassNET.Native;
+using fartclassNET.Util;
 
-namespace ReClassNET.Core
+namespace fartclassNET.Core
 {
 	public delegate bool EnumerateInstructionCallback(ref InstructionData data);
 

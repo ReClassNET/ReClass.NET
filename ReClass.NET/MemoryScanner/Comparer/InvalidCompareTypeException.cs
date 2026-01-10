@@ -1,6 +1,6 @@
-﻿using System;
+using System;
 
-namespace ReClassNET.MemoryScanner.Comparer
+namespace fartclassNET.MemoryScanner.Comparer
 {
 	public class InvalidCompareTypeException : Exception
 	{

@@ -1,7 +1,7 @@
-﻿using System;
+using System;
 using System.Xml.Linq;
 
-namespace ReClassNET.Extensions
+namespace fartclassNET.Extensions
 {
 	public static class XAttributeExtensions
 	{

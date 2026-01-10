@@ -1,10 +1,10 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using NFluent;
-using ReClassNET.MemoryScanner;
+using fartclassNET.MemoryScanner;
 using Xunit;
 
-namespace ReClass.NET_Tests.MemoryScanner
+namespace fartclass.NET_Tests.MemoryScanner
 {
 	public class BytePatternTest
 	{

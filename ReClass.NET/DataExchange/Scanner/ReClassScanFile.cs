@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
@@ -6,15 +6,15 @@ using System.IO.Compression;
 using System.Linq;
 using System.Text;
 using System.Xml.Linq;
-using ReClassNET.Extensions;
-using ReClassNET.Logger;
-using ReClassNET.MemoryScanner;
+using fartclassNET.Extensions;
+using fartclassNET.Logger;
+using fartclassNET.MemoryScanner;
 
-namespace ReClassNET.DataExchange.Scanner
+namespace fartclassNET.DataExchange.Scanner
 {
-	public class ReClassScanFile : IScannerImport, IScannerExport
+	public class fartclassScanFile : IScannerImport, IScannerExport
 	{
-		public const string FormatName = "ReClass.NET Scanner File";
+		public const string FormatName = "fartclass.NET Scanner File";
 		public const string FileExtension = ".rcnetscan";
 
 		private const string Version1 = "1";

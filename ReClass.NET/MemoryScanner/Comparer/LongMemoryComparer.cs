@@ -1,8 +1,8 @@
 using System;
 using System.Diagnostics;
-using ReClassNET.Util.Conversion;
+using fartclassNET.Util.Conversion;
 
-namespace ReClassNET.MemoryScanner.Comparer
+namespace fartclassNET.MemoryScanner.Comparer
 {
 	public class LongMemoryComparer : ISimpleScanComparer
 	{

@@ -1,13 +1,13 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
-using ReClassNET.Logger;
-using ReClassNET.UI;
+using fartclassNET.Logger;
+using fartclassNET.UI;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public partial class LogForm : IconForm
 	{

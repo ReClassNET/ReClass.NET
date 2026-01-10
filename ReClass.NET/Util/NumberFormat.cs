@@ -1,7 +1,7 @@
-﻿using System.Diagnostics.Contracts;
+using System.Diagnostics.Contracts;
 using System.Globalization;
 
-namespace ReClassNET.Util
+namespace fartclassNET.Util
 {
 	public static class NumberFormat
 	{

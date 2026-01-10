@@ -1,7 +1,7 @@
-﻿using System;
-using ReClassNET.Debugger;
+using System;
+using fartclassNET.Debugger;
 
-namespace ReClassNET.Core
+namespace fartclassNET.Core
 {
 	public delegate void EnumerateProcessCallback(ref EnumerateProcessData data);
 	public delegate void EnumerateRemoteSectionCallback(ref EnumerateRemoteSectionData data);

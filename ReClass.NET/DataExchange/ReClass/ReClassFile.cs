@@ -1,24 +1,24 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Linq;
 using System.Xml.Linq;
-using ReClassNET.DataExchange.ReClass.Legacy;
-using ReClassNET.Extensions;
-using ReClassNET.Logger;
-using ReClassNET.Nodes;
-using ReClassNET.Project;
+using fartclassNET.DataExchange.fartclass.Legacy;
+using fartclassNET.Extensions;
+using fartclassNET.Logger;
+using fartclassNET.Nodes;
+using fartclassNET.Project;
 
-namespace ReClassNET.DataExchange.ReClass
+namespace fartclassNET.DataExchange.fartclass
 {
-	public class ReClassFile : IReClassImport
+	public class fartclassFile : IfartclassImport
 	{
-		public const string FormatName = "ReClass File";
-		public const string FileExtension = ".reclass";
+		public const string FormatName = "fartclass File";
+		public const string FileExtension = ".fartclass";
 
-		private readonly ReClassNetProject project;
+		private readonly fartclassNetProject project;
 
-		public ReClassFile(ReClassNetProject project)
+		public fartclassFile(fartclassNetProject project)
 		{
 			Contract.Requires(project != null);
 
@@ -39,17 +39,17 @@ namespace ReClassNET.DataExchange.ReClass
 			{
 				switch (versionComment.Value.Substring(0, 12).ToLower())
 				{
-					case "reclass 2011":
-					case "reclass 2013":
+					case "fartclass 2011":
+					case "fartclass 2013":
 						typeMap = typeMap2013;
 						break;
-					case "reclass 2015":
-					case "reclass 2016":
+					case "fartclass 2015":
+					case "fartclass 2016":
 						typeMap = typeMap2016;
 						break;
 					default:
 						logger.Log(LogLevel.Warning, $"Unknown file version: {versionComment.Value}");
-						logger.Log(LogLevel.Warning, "Defaulting to ReClass 2016.");
+						logger.Log(LogLevel.Warning, "Defaulting to fartclass 2016.");
 
 						typeMap = typeMap2016;
 						break;
@@ -86,7 +86,7 @@ namespace ReClassNET.DataExchange.ReClass
 			}
 		}
 
-		/// <summary>Parse ReClass address string and transform it into a ReClass.NET formula.</summary>
+		/// <summary>Parse fartclass address string and transform it into a fartclass.NET formula.</summary>
 		/// <param name="address">The address string.</param>
 		/// <returns>A string.</returns>
 		private static string TransformAddressString(string address)
@@ -275,7 +275,7 @@ namespace ReClassNET.DataExchange.ReClass
 			}
 		}
 
-		#region ReClass 2011 / ReClass 2013
+		#region fartclass 2011 / fartclass 2013
 
 		private static readonly Type[] typeMap2013 =
 		{
@@ -314,7 +314,7 @@ namespace ReClassNET.DataExchange.ReClass
 
 		#endregion
 
-		#region ReClass 2015 / ReClass 2016
+		#region fartclass 2015 / fartclass 2016
 
 		private static readonly Type[] typeMap2016 =
 		{

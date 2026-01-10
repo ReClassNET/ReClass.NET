@@ -1,7 +1,7 @@
-﻿using System.Diagnostics.Contracts;
+using System.Diagnostics.Contracts;
 using System.Windows.Forms;
 
-namespace ReClassNET.Debugger
+namespace fartclassNET.Debugger
 {
 	public static class RemoteDebuggerExtensions
 	{
@@ -11,7 +11,7 @@ namespace ReClassNET.Debugger
 
 			return debugger.StartDebuggerIfNeeded(
 				() => MessageBox.Show(
-					"This will attach the debugger of ReClass.NET to the current process. Continue?",
+					"This will attach the debugger of fartclass.NET to the current process. Continue?",
 					"Confirmation",
 					MessageBoxButtons.YesNo,
 					MessageBoxIcon.Question

@@ -1,8 +1,8 @@
-﻿namespace ReClassNET.DataExchange.ReClass
+namespace fartclassNET.DataExchange.fartclass
 {
-	public partial class ReClassNetFile
+	public partial class fartclassNetFile
 	{
-		public const string FormatName = "ReClass.NET File";
+		public const string FormatName = "fartclass.NET File";
 		public const string FileExtension = ".rcnet";
 		public const string FileExtensionId = "rcnetfile";
 
@@ -13,7 +13,7 @@
 
 		private const string SerializationClassName = "__Serialization_Class__";
 
-		public const string XmlRootElement = "reclass";
+		public const string XmlRootElement = "fartclass";
 		public const string XmlCustomDataElement = "custom_data";
 		public const string XmlTypeMappingElement = "type_mapping";
 		public const string XmlEnumsElement = "enums";

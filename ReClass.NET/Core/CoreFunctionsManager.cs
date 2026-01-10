@@ -1,14 +1,14 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.IO;
 using System.Linq;
 using System.Windows.Forms;
-using ReClassNET.Debugger;
-using ReClassNET.Extensions;
-using ReClassNET.Memory;
+using fartclassNET.Debugger;
+using fartclassNET.Extensions;
+using fartclassNET.Memory;
 
-namespace ReClassNET.Core
+namespace fartclassNET.Core
 {
 	public class CoreFunctionsManager : IDisposable
 	{

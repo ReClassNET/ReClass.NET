@@ -1,20 +1,20 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.IO;
 using System.Windows.Forms;
-using ReClassNET.Logger;
-using ReClassNET.Nodes;
-using ReClassNET.Project;
+using fartclassNET.Logger;
+using fartclassNET.Nodes;
+using fartclassNET.Project;
 
-namespace ReClassNET.DataExchange.ReClass
+namespace fartclassNET.DataExchange.fartclass
 {
-	public class ReClassClipboard
+	public class fartclassClipboard
 	{
 		/// <summary>The clipboard format string.</summary>
-		private const string ClipboardFormat = "ReClass.NET::Nodes";
+		private const string ClipboardFormat = "fartclass.NET::Nodes";
 
-		/// <summary>Checks if ReClass.NET nodes are present in the clipboard.</summary>
+		/// <summary>Checks if fartclass.NET nodes are present in the clipboard.</summary>
 		public static bool ContainsNodes => Clipboard.ContainsData(ClipboardFormat);
 
 		/// <summary>Copies the nodes to the clipboard.</summary>
@@ -27,7 +27,7 @@ namespace ReClassNET.DataExchange.ReClass
 
 			using var ms = new MemoryStream();
 
-			ReClassNetFile.SerializeNodesToStream(ms, nodes, logger);
+			fartclassNetFile.SerializeNodesToStream(ms, nodes, logger);
 
 			Clipboard.SetData(ClipboardFormat, ms.ToArray());
 		}
@@ -36,7 +36,7 @@ namespace ReClassNET.DataExchange.ReClass
 		/// <param name="templateProject">The project to resolve class references.</param>
 		/// <param name="logger">The logger.</param>
 		/// <returns>A list of <see cref="ClassNode"/> and <see cref="BaseNode"/>. If no data was present, both lists are empty.</returns>
-		public static Tuple<List<ClassNode>, List<BaseNode>> Paste(ReClassNetProject templateProject, ILogger logger)
+		public static Tuple<List<ClassNode>, List<BaseNode>> Paste(fartclassNetProject templateProject, ILogger logger)
 		{
 			Contract.Requires(templateProject != null);
 			Contract.Requires(logger != null);
@@ -46,7 +46,7 @@ namespace ReClassNET.DataExchange.ReClass
 			{
 				using var ms = new MemoryStream(data);
 
-				return ReClassNetFile.DeserializeNodesFromStream(ms, templateProject, logger);
+				return fartclassNetFile.DeserializeNodesFromStream(ms, templateProject, logger);
 			}
 
 			return Tuple.Create(new List<ClassNode>(), new List<BaseNode>());

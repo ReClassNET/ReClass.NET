@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Text;
 using System.Text.RegularExpressions;
 
-namespace ReClassNET.MemoryScanner.Comparer
+namespace fartclassNET.MemoryScanner.Comparer
 {
 	public class RegexStringMemoryComparer : IComplexScanComparer
 	{

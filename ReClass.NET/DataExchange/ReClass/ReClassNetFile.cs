@@ -2,24 +2,24 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Linq;
-using ReClassNET.DataExchange.ReClass.Legacy;
-using ReClassNET.Nodes;
-using ReClassNET.Project;
+using fartclassNET.DataExchange.fartclass.Legacy;
+using fartclassNET.Nodes;
+using fartclassNET.Project;
 
-namespace ReClassNET.DataExchange.ReClass
+namespace fartclassNET.DataExchange.fartclass
 {
-	public partial class ReClassNetFile : IReClassImport, IReClassExport
+	public partial class fartclassNetFile : IfartclassImport, IfartclassExport
 	{
-		private readonly ReClassNetProject project;
+		private readonly fartclassNetProject project;
 
-		public ReClassNetFile(ReClassNetProject project)
+		public fartclassNetFile(fartclassNetProject project)
 		{
 			Contract.Requires(project != null);
 
 			this.project = project;
 		}
 
-		static ReClassNetFile()
+		static fartclassNetFile()
 		{
 			// Obsolete: The name of the class was changed. Because of this older versions can't load these nodes.
 			buildInStringToTypeMap["UTF8TextNode"] = typeof(Utf8TextNode);

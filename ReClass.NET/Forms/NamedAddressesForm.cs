@@ -1,13 +1,13 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Linq;
 using System.Windows.Forms;
-using ReClassNET.Extensions;
-using ReClassNET.Memory;
-using ReClassNET.UI;
+using fartclassNET.Extensions;
+using fartclassNET.Memory;
+using fartclassNET.UI;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public partial class NamedAddressesForm : IconForm
 	{

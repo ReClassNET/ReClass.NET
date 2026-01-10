@@ -1,6 +1,6 @@
 using System;
 
-namespace ReClassNET.Util.Conversion
+namespace fartclassNET.Util.Conversion
 {
 	public sealed class LittleEndianBitConverter : EndianBitConverter
 	{

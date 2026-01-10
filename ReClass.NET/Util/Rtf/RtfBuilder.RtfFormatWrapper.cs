@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using System.Diagnostics.Contracts;
 using System.Drawing;
 
-namespace ReClassNET.Util.Rtf
+namespace fartclassNET.Util.Rtf
 {
 	partial class RtfBuilder
 	{

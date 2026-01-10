@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using System.Diagnostics;
 using System.Diagnostics.Contracts;
 
-namespace ReClassNET.Extensions
+namespace fartclassNET.Extensions
 {
 	public static class ByteExtension
 	{

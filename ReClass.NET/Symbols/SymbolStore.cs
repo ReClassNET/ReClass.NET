@@ -6,11 +6,11 @@ using System.Linq;
 using System.Runtime.InteropServices;
 using Dia2Lib;
 using Microsoft.Win32;
-using ReClassNET.Extensions;
-using ReClassNET.Memory;
-using ReClassNET.Native;
+using fartclassNET.Extensions;
+using fartclassNET.Memory;
+using fartclassNET.Native;
 
-namespace ReClassNET.Symbols
+namespace fartclassNET.Symbols
 {
 	class DiaUtil : IDisposable
 	{

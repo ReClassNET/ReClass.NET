@@ -1,9 +1,9 @@
-﻿using System;
+using System;
 using NFluent;
-using ReClassNET.Util;
+using fartclassNET.Util;
 using Xunit;
 
-namespace ReClass.NET_Tests.Util
+namespace fartclass.NET_Tests.Util
 {
 	public class IntPtrComparerTest
 	{

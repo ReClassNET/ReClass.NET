@@ -1,9 +1,9 @@
-﻿using System;
+using System;
 using System.Diagnostics.Contracts;
 using System.Drawing;
-using ReClassNET.Native;
+using fartclassNET.Native;
 
-namespace ReClassNET.Memory
+namespace fartclassNET.Memory
 {
 	public class ProcessInfo
 	{

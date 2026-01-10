@@ -1,9 +1,9 @@
 using System.Drawing;
-using ReClassNET.Controls;
-using ReClassNET.Extensions;
-using ReClassNET.UI;
+using fartclassNET.Controls;
+using fartclassNET.Extensions;
+using fartclassNET.UI;
 
-namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	public class BoolNode : BaseNumericNode
 	{

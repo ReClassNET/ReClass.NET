@@ -3,11 +3,11 @@ using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Linq;
 using System.Windows.Forms;
-using ReClassNET.Controls;
-using ReClassNET.Project;
-using ReClassNET.UI;
+using fartclassNET.Controls;
+using fartclassNET.Project;
+using fartclassNET.UI;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public partial class EnumEditorForm : IconForm
 	{

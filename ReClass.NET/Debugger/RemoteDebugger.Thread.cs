@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using System.Diagnostics.Contracts;
 using System.Threading;
 
-namespace ReClassNET.Debugger
+namespace fartclassNET.Debugger
 {
 	public partial class RemoteDebugger
 	{

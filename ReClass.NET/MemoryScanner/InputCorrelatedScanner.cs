@@ -5,11 +5,11 @@ using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using ReClassNET.Input;
-using ReClassNET.Memory;
-using ReClassNET.MemoryScanner.Comparer;
+using fartclassNET.Input;
+using fartclassNET.Memory;
+using fartclassNET.MemoryScanner.Comparer;
 
-namespace ReClassNET.MemoryScanner
+namespace fartclassNET.MemoryScanner
 {
 	public class InputCorrelatedScanner : Scanner
 	{

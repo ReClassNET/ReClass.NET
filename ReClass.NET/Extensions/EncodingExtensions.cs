@@ -1,7 +1,7 @@
 using System;
 using System.Text;
 
-namespace ReClassNET.Extensions
+namespace fartclassNET.Extensions
 {
 	public static class EncodingExtension
 	{

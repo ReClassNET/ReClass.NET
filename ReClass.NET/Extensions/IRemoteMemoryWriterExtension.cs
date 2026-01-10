@@ -1,8 +1,8 @@
 using System;
 using System.Text;
-using ReClassNET.Memory;
+using fartclassNET.Memory;
 
-namespace ReClassNET.Extensions
+namespace fartclassNET.Extensions
 {
 	public static class IRemoteMemoryWriterExtension
 	{
@@ -28,7 +28,7 @@ namespace ReClassNET.Extensions
 
 		public static void WriteRemoteMemory(this IRemoteMemoryWriter writer, IntPtr address, IntPtr value)
 		{
-#if RECLASSNET64
+#if fartclassNET64
 			writer.WriteRemoteMemory(address, value.ToInt64());
 #else
 			writer.WriteRemoteMemory(address, value.ToInt32());

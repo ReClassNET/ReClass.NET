@@ -1,6 +1,6 @@
 using System.ComponentModel;
 
-namespace ReClassNET.MemoryScanner
+namespace fartclassNET.MemoryScanner
 {
 	public enum ScanValueType
 	{

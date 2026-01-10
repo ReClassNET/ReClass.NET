@@ -4,11 +4,11 @@ using System.ComponentModel;
 using System.Diagnostics.Contracts;
 using System.Linq;
 using System.Windows.Forms;
-using ReClassNET.Extensions;
-using ReClassNET.Nodes;
-using ReClassNET.Project;
+using fartclassNET.Extensions;
+using fartclassNET.Nodes;
+using fartclassNET.Project;
 
-namespace ReClassNET.Controls
+namespace fartclassNET.Controls
 {
 	public partial class ProjectView : UserControl
 	{

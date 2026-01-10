@@ -2,7 +2,7 @@ using System;
 using System.Diagnostics.Contracts;
 using System.Runtime.InteropServices;
 
-namespace ReClassNET.Symbols
+namespace fartclassNET.Symbols
 {
 	class DisposableWrapper : IDisposable
 	{

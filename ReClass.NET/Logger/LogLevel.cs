@@ -1,4 +1,4 @@
-﻿namespace ReClassNET.Logger
+namespace fartclassNET.Logger
 {
 	public enum LogLevel
 	{

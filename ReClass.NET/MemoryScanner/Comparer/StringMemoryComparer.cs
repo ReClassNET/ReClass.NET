@@ -1,9 +1,9 @@
 using System;
 using System.Diagnostics;
 using System.Text;
-using ReClassNET.Extensions;
+using fartclassNET.Extensions;
 
-namespace ReClassNET.MemoryScanner.Comparer
+namespace fartclassNET.MemoryScanner.Comparer
 {
 	public class StringMemoryComparer : ISimpleScanComparer
 	{

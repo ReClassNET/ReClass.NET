@@ -1,9 +1,9 @@
-﻿using System;
+using System;
 using NFluent;
-using ReClassNET.Extensions;
+using fartclassNET.Extensions;
 using Xunit;
 
-namespace ReClass.NET_Tests.Extensions
+namespace fartclass.NET_Tests.Extensions
 {
 	public class IntPtrExtensionTest
 	{
@@ -26,7 +26,7 @@ namespace ReClass.NET_Tests.Extensions
 			{ (IntPtr)1, false },
 			{ (IntPtr)0x10000, true },
 			{ (IntPtr)int.MaxValue, true },
-#if RECLASSNET64
+#if fartclassNET64
 			{ (IntPtr)long.MaxValue + 1, false }
 #else
 			{ (IntPtr)int.MaxValue + 1, false }

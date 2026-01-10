@@ -2,12 +2,12 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Linq;
-using ReClassNET.Nodes;
-using ReClassNET.Util;
+using fartclassNET.Nodes;
+using fartclassNET.Util;
 
-namespace ReClassNET.Project
+namespace fartclassNET.Project
 {
-	public class ReClassNetProject : IDisposable
+	public class fartclassNetProject : IDisposable
 	{
 		public delegate void ClassesChangedEvent(ClassNode sender);
 		public event ClassesChangedEvent ClassAdded;

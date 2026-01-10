@@ -3,13 +3,13 @@ using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Drawing;
 using System.Globalization;
-using ReClassNET.Controls;
-using ReClassNET.Extensions;
-using ReClassNET.Memory;
-using ReClassNET.UI;
-using ReClassNET.Util;
+using fartclassNET.Controls;
+using fartclassNET.Extensions;
+using fartclassNET.Memory;
+using fartclassNET.UI;
+using fartclassNET.Util;
 
-namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	public abstract class BaseHexNode : BaseNode
 	{

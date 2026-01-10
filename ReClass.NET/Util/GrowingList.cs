@@ -1,7 +1,7 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 
-namespace ReClassNET.Util
+namespace fartclassNET.Util
 {
 	public class GrowingList<T>
 	{

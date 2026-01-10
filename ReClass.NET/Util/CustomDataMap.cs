@@ -1,10 +1,10 @@
-﻿using System;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Xml.Linq;
 
-namespace ReClassNET.Util
+namespace fartclassNET.Util
 {
 	/// <summary>
 	/// A class which stores custom data items from plugins.

@@ -114,7 +114,7 @@ extern "C" void RC_CallConv EnumerateProcesses(EnumerateProcessCallback callback
 							auto auxvPath = processPath / "auxv";
 
 							auto platform = GetProcessPlatform(auxvPath.string());
-#ifdef RECLASSNET64
+#ifdef fartclassNET64
 							if (platform == Platform::X64)
 #else
 							if (platform == Platform::X86)

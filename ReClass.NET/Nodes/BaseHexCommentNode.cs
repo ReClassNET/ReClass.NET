@@ -2,11 +2,11 @@ using System;
 using System.Diagnostics.Contracts;
 using System.Linq;
 using System.Text;
-using ReClassNET.Controls;
-using ReClassNET.Extensions;
-using ReClassNET.UI;
+using fartclassNET.Controls;
+using fartclassNET.Extensions;
+using fartclassNET.UI;
 
-namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	public abstract class BaseHexCommentNode : BaseHexNode
 	{

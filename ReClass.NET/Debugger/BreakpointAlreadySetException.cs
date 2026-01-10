@@ -1,7 +1,7 @@
-﻿using System;
+using System;
 using System.Diagnostics.Contracts;
 
-namespace ReClassNET.Debugger
+namespace fartclassNET.Debugger
 {
 	public class BreakpointAlreadySetException : Exception
 	{

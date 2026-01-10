@@ -1,6 +1,6 @@
 #pragma once
 
-#include "../ReClassNET_Plugin.hpp"
+#include "../fartclassNET_Plugin.hpp"
 #include "../Shared/Keys.hpp"
 
 void RC_CallConv EnumerateProcesses(EnumerateProcessCallback callbackProcess);

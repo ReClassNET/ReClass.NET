@@ -1,8 +1,8 @@
 using System.Drawing;
 using System.Text;
-using ReClassNET.Controls;
+using fartclassNET.Controls;
 
-namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	public class Utf32TextNode : BaseTextNode
 	{

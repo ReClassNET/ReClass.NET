@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Diagnostics.Contracts;
 using System.IO;
-using ReClassNET.CodeGenerator;
-using ReClassNET.Core;
-using ReClassNET.DataExchange.ReClass;
-using ReClassNET.Extensions;
-using ReClassNET.Logger;
-using ReClassNET.Native;
-using ReClassNET.Nodes;
-using ReClassNET.UI;
+using fartclassNET.CodeGenerator;
+using fartclassNET.Core;
+using fartclassNET.DataExchange.fartclass;
+using fartclassNET.Extensions;
+using fartclassNET.Logger;
+using fartclassNET.Native;
+using fartclassNET.Nodes;
+using fartclassNET.UI;
 
-namespace ReClassNET.Plugins
+namespace fartclassNET.Plugins
 {
 	internal sealed class PluginManager
 	{

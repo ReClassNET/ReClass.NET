@@ -1,7 +1,7 @@
-﻿using System;
+using System;
 using System.Text;
 
-namespace ReClassNET.Util
+namespace fartclassNET.Util
 {
 	public static class BitString
 	{

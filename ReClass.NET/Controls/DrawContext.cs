@@ -1,10 +1,10 @@
 using System;
 using System.Collections.Generic;
 using System.Drawing;
-using ReClassNET.Memory;
-using ReClassNET.UI;
+using fartclassNET.Memory;
+using fartclassNET.UI;
 
-namespace ReClassNET.Controls
+namespace fartclassNET.Controls
 {
 	public class DrawContext
 	{

@@ -1,6 +1,6 @@
 using System.Diagnostics.Contracts;
 
-namespace ReClassNET.Util
+namespace fartclassNET.Util
 {
 	public static class HexadecimalFormatter
 	{

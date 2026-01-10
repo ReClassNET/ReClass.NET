@@ -1,6 +1,6 @@
-﻿using System;
+using System;
 
-namespace ReClassNET.Logger
+namespace fartclassNET.Logger
 {
 	/// <summary>A logger that does nothing.</summary>
 	public class NullLogger : ILogger

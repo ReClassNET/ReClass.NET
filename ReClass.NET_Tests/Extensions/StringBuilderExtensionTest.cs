@@ -1,9 +1,9 @@
-﻿using System.Text;
+using System.Text;
 using NFluent;
-using ReClassNET.Extensions;
+using fartclassNET.Extensions;
 using Xunit;
 
-namespace ReClass.NET_Tests.Extensions
+namespace fartclass.NET_Tests.Extensions
 {
 	public class StringBuilderExtensionTest
 	{

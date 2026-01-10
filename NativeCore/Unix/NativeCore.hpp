@@ -3,7 +3,7 @@
 #include <string>
 #include <sstream>
 
-#include "../ReClassNET_Plugin.hpp"
+#include "../fartclassNET_Plugin.hpp"
 #include "../Shared/Keys.hpp"
 
 extern "C"

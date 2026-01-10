@@ -3,9 +3,9 @@ using System.Diagnostics.Contracts;
 using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Drawing.Imaging;
-using ReClassNET.Native;
+using fartclassNET.Native;
 
-namespace ReClassNET.UI
+namespace fartclassNET.UI
 {
 	public static class DpiUtil
 	{

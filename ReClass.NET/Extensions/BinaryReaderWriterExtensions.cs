@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using System.Diagnostics.Contracts;
 using System.IO;
 
-namespace ReClassNET.Extensions
+namespace fartclassNET.Extensions
 {
 	public static class BinaryReaderWriterExtension
 	{
@@ -10,7 +10,7 @@ namespace ReClassNET.Extensions
 		{
 			Contract.Requires(br != null);
 
-#if RECLASSNET64
+#if fartclassNET64
 			return (IntPtr)br.ReadInt64();
 #else
 			return (IntPtr)br.ReadInt32();
@@ -21,7 +21,7 @@ namespace ReClassNET.Extensions
 		{
 			Contract.Requires(bw != null);
 
-#if RECLASSNET64
+#if fartclassNET64
 			bw.Write(value.ToInt64());
 #else
 			bw.Write(value.ToInt32());

@@ -1,4 +1,4 @@
-namespace ReClassNET.Controls
+namespace fartclassNET.Controls
 {
 	partial class DualValueBox
 	{

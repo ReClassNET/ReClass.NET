@@ -2,12 +2,12 @@ using System;
 using System.Collections.Generic;
 using Moq;
 using NFluent;
-using ReClassNET.AddressParser;
-using ReClassNET.Memory;
-using ReClassNET.Util.Conversion;
+using fartclassNET.AddressParser;
+using fartclassNET.Memory;
+using fartclassNET.Util.Conversion;
 using Xunit;
 
-namespace ReClass.NET_Tests.AddressParser
+namespace fartclass.NET_Tests.AddressParser
 {
 	public abstract class ExecutorTest
 	{

@@ -1,7 +1,7 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using System.Windows.Forms;
 
-namespace ReClassNET.Extensions
+namespace fartclassNET.Extensions
 {
 	public static class DataGridViewExtension
 	{

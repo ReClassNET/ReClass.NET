@@ -1,7 +1,7 @@
-﻿using System;
+using System;
 using System.Windows.Forms;
 
-namespace ReClassNET.Core
+namespace fartclassNET.Core
 {
 	public interface IInternalCoreFunctions
 	{

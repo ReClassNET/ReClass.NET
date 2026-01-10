@@ -1,6 +1,6 @@
-using ReClassNET.Controls;
+using fartclassNET.Controls;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	partial class AboutForm
 	{
@@ -64,7 +64,7 @@ namespace ReClassNET.Forms
 			this.infoLabel.Name = "infoLabel";
 			this.infoLabel.Size = new System.Drawing.Size(333, 26);
 			this.infoLabel.TabIndex = 1;
-			this.infoLabel.Text = "This is a port of ReClass to the .NET platform with additional features.\r\nReClass" +
+			this.infoLabel.Text = "This is a port of fartclass to the .NET platform with additional features.\r\nfartclass" +
     " was originally written by DrUnKeN ChEeTaH.";
 			// 
 			// platformLabel
@@ -182,7 +182,7 @@ namespace ReClassNET.Forms
 			this.MinimizeBox = false;
 			this.Name = "AboutForm";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-			this.Text = "ReClass.NET - Info";
+			this.Text = "fartclass.NET - Info";
 			((System.ComponentModel.ISupportInitialize)(this.bannerBox)).EndInit();
 			this.licenseGroupBox.ResumeLayout(false);
 			this.licenseGroupBox.PerformLayout();

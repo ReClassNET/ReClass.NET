@@ -1,12 +1,12 @@
-﻿using System.Windows.Forms;
+using System.Windows.Forms;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public class IconForm : Form
 	{
 		public IconForm()
 		{
-			Icon = Properties.Resources.ReClassNet;
+			Icon = Properties.Resources.fartclassNet;
 		}
 	}
 }

@@ -1,7 +1,7 @@
-﻿using System.Drawing;
+using System.Drawing;
 using System.Windows.Forms;
 
-namespace ReClassNET.UI
+namespace fartclassNET.UI
 {
 	internal class CustomToolStripProfessionalRenderer : ToolStripProfessionalRenderer
 	{

@@ -1,10 +1,10 @@
 using System;
 using System.Drawing;
-using ReClassNET.Controls;
-using ReClassNET.Memory;
-using ReClassNET.UI;
+using fartclassNET.Controls;
+using fartclassNET.Memory;
+using fartclassNET.UI;
 
-namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	public class Hex32Node : BaseHexCommentNode
 	{

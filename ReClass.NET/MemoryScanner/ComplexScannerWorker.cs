@@ -1,8 +1,8 @@
 using System.Collections.Generic;
 using System.Threading;
-using ReClassNET.MemoryScanner.Comparer;
+using fartclassNET.MemoryScanner.Comparer;
 
-namespace ReClassNET.MemoryScanner
+namespace fartclassNET.MemoryScanner
 {
 	internal class ComplexScannerWorker : IScannerWorker
 	{

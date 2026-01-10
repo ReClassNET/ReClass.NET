@@ -6,13 +6,13 @@ using System.Drawing;
 using System.IO;
 using System.Linq;
 using System.Text;
-using ReClassNET.Controls;
-using ReClassNET.Extensions;
-using ReClassNET.Logger;
-using ReClassNET.Nodes;
-using ReClassNET.Project;
+using fartclassNET.Controls;
+using fartclassNET.Extensions;
+using fartclassNET.Logger;
+using fartclassNET.Nodes;
+using fartclassNET.Project;
 
-namespace ReClassNET.CodeGenerator
+namespace fartclassNET.CodeGenerator
 {
 	public delegate void WriteNodeFunc(IndentedTextWriter writer, BaseNode node, ILogger logger);
 

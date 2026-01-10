@@ -1,12 +1,12 @@
 using System;
 using System.Drawing;
 using System.Globalization;
-using ReClassNET.Controls;
-using ReClassNET.Extensions;
-using ReClassNET.Memory;
-using ReClassNET.UI;
+using fartclassNET.Controls;
+using fartclassNET.Extensions;
+using fartclassNET.Memory;
+using fartclassNET.UI;
 
-namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	public class NUIntNode : BaseNumericNode
 	{
@@ -21,7 +21,7 @@ namespace ReClassNET.Nodes
 		public override Size Draw(DrawContext context, int x, int y)
 		{
 			var value = ReadValueFromMemory(context.Memory)
-#if RECLASSNET64
+#if fartclassNET64
 				.ToUInt64();
 #else
 				.ToUInt32();
@@ -35,7 +35,7 @@ namespace ReClassNET.Nodes
 
 			if (spot.Id == 0 || spot.Id == 1)
 			{
-#if RECLASSNET64
+#if fartclassNET64
 				if (ulong.TryParse(spot.Text, out var val) || spot.Text.TryGetHexString(out var hexValue) && ulong.TryParse(hexValue, NumberStyles.HexNumber, null, out val))
 				{
 					spot.Process.WriteRemoteMemory(spot.Address, val);

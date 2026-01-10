@@ -7,31 +7,31 @@ using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using ReClassNET.AddressParser;
-using ReClassNET.CodeGenerator;
-using ReClassNET.Controls;
-using ReClassNET.Core;
-using ReClassNET.DataExchange.ReClass;
-using ReClassNET.Extensions;
-using ReClassNET.Memory;
-using ReClassNET.MemoryScanner;
-using ReClassNET.MemoryScanner.Comparer;
-using ReClassNET.Nodes;
-using ReClassNET.Plugins;
-using ReClassNET.Project;
-using ReClassNET.UI;
-using ReClassNET.Util;
-using ReClassNET.Util.Conversion;
+using fartclassNET.AddressParser;
+using fartclassNET.CodeGenerator;
+using fartclassNET.Controls;
+using fartclassNET.Core;
+using fartclassNET.DataExchange.fartclass;
+using fartclassNET.Extensions;
+using fartclassNET.Memory;
+using fartclassNET.MemoryScanner;
+using fartclassNET.MemoryScanner.Comparer;
+using fartclassNET.Nodes;
+using fartclassNET.Plugins;
+using fartclassNET.Project;
+using fartclassNET.UI;
+using fartclassNET.Util;
+using fartclassNET.Util.Conversion;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public partial class MainForm : IconForm
 	{
 		private readonly PluginManager pluginManager;
 		private readonly IconProvider iconProvider = new IconProvider();
 
-		private ReClassNetProject currentProject;
-		public ReClassNetProject CurrentProject => currentProject;
+		private fartclassNetProject currentProject;
+		public fartclassNetProject CurrentProject => currentProject;
 
 		private ClassNode currentClassNode;
 
@@ -126,7 +126,7 @@ namespace ReClassNET.Forms
 			
 			if (createDefaultProject)
 			{
-				SetProject(new ReClassNetProject());
+				SetProject(new fartclassNetProject());
 
 				LinkedWindowFeatures.CreateDefaultClass();
 			}
@@ -277,7 +277,7 @@ namespace ReClassNET.Forms
 
 		private void clearProjectToolStripMenuItem_Click(object sender, EventArgs e)
 		{
-			SetProject(new ReClassNetProject());
+			SetProject(new fartclassNetProject());
 		}
 
 		private void saveToolStripMenuItem_Click(object sender, EventArgs e)
@@ -294,7 +294,7 @@ namespace ReClassNET.Forms
 				return;
 			}
 
-			var file = new ReClassNetFile(currentProject);
+			var file = new fartclassNetFile(currentProject);
 			file.Save(currentProject.Path, Program.Logger);
 		}
 
@@ -307,8 +307,8 @@ namespace ReClassNET.Forms
 
 			using var sfd = new SaveFileDialog
 			{
-				DefaultExt = ReClassNetFile.FileExtension,
-				Filter = $"{ReClassNetFile.FormatName} (*{ReClassNetFile.FileExtension})|*{ReClassNetFile.FileExtension}"
+				DefaultExt = fartclassNetFile.FileExtension,
+				Filter = $"{fartclassNetFile.FormatName} (*{fartclassNetFile.FileExtension})|*{fartclassNetFile.FileExtension}"
 			};
 
 			if (sfd.ShowDialog() == DialogResult.OK)
@@ -504,7 +504,7 @@ namespace ReClassNET.Forms
 			dissectNodesToolStripMenuItem.Enabled = count > 0 && !nodeIsClass;
 			searchForEqualValuesToolStripMenuItem.Enabled = count == 1 && nodeIsSearchableValueNode;
 
-			pasteNodesToolStripMenuItem.Enabled = count == 1 && ReClassClipboard.ContainsNodes;
+			pasteNodesToolStripMenuItem.Enabled = count == 1 && fartclassClipboard.ContainsNodes;
 			removeToolStripMenuItem.Enabled = !nodeIsClass;
 
 			copyAddressToolStripMenuItem.Enabled = !nodeIsClass;
@@ -637,7 +637,7 @@ namespace ReClassNET.Forms
 				case NIntNode node:
 				{
 					var value = node.ReadValueFromMemory(selectedNode.Memory);
-#if RECLASSNET64
+#if fartclassNET64
 					comparer = new LongMemoryComparer(ScanCompareType.Equal, value.ToInt64(), 0L, bitConverter);
 #else
 					comparer = new IntegerMemoryComparer(ScanCompareType.Equal, value.ToInt32(), 0, bitConverter);
@@ -647,7 +647,7 @@ namespace ReClassNET.Forms
 				case NUIntNode node:
 				{
 					var value = node.ReadValueFromMemory(selectedNode.Memory);
-#if RECLASSNET64
+#if fartclassNET64
 					comparer = new LongMemoryComparer(ScanCompareType.Equal, (long)value.ToUInt64(), 0L, bitConverter);
 #else
 					comparer = new IntegerMemoryComparer(ScanCompareType.Equal, (int)value.ToUInt32(), 0, bitConverter);
@@ -756,9 +756,9 @@ namespace ReClassNET.Forms
 				{
 					switch (Path.GetExtension(files.First()))
 					{
-						case ReClassNetFile.FileExtension:
-						case ReClassQtFile.FileExtension:
-						case ReClassFile.FileExtension:
+						case fartclassNetFile.FileExtension:
+						case fartclassQtFile.FileExtension:
+						case fartclassFile.FileExtension:
 							e.Effect = DragDropEffects.Copy;
 							break;
 					}

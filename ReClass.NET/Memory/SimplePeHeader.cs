@@ -1,7 +1,7 @@
-﻿using System;
+using System;
 using System.IO;
 
-namespace ReClassNET.Memory
+namespace fartclassNET.Memory
 {
 	public class SimplePeHeader
 	{

@@ -1,7 +1,7 @@
-﻿using System.Drawing;
+using System.Drawing;
 using System.Windows.Forms;
 
-namespace ReClassNET.Extensions
+namespace fartclassNET.Extensions
 {
 	public static class GraphicsExtension
 	{

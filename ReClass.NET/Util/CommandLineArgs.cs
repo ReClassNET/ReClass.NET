@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 
-namespace ReClassNET.Util
+namespace fartclassNET.Util
 {
 	public class CommandLineArgs
 	{

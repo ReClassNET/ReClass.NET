@@ -2,9 +2,9 @@ using System;
 using System.Diagnostics.Contracts;
 using System.Linq;
 using System.Text;
-using ReClassNET.Extensions;
+using fartclassNET.Extensions;
 
-namespace ReClassNET.MemoryScanner
+namespace fartclassNET.MemoryScanner
 {
 	public abstract class ScanResult
 	{

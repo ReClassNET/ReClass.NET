@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Diagnostics.Contracts;
 using System.IO;
-using ReClassNET.Extensions;
-using ReClassNET.Native;
-using ReClassNET.Nodes;
+using fartclassNET.Extensions;
+using fartclassNET.Native;
+using fartclassNET.Nodes;
 
-namespace ReClassNET.Plugins
+namespace fartclassNET.Plugins
 {
 	internal class PluginInfo : IDisposable
 	{
-		public const string PluginName = "ReClass.NET Plugin";
-		public const string PluginNativeName = "ReClass.NET Native Plugin";
+		public const string PluginName = "fartclass.NET Plugin";
+		public const string PluginNativeName = "fartclass.NET Native Plugin";
 
 		public string FilePath { get; }
 

@@ -1,14 +1,14 @@
 using System;
 using System.Diagnostics.Contracts;
 using System.Windows.Forms;
-using ReClassNET.Controls;
-using ReClassNET.Extensions;
-using ReClassNET.Native;
-using ReClassNET.Project;
-using ReClassNET.UI;
-using ReClassNET.Util;
+using fartclassNET.Controls;
+using fartclassNET.Extensions;
+using fartclassNET.Native;
+using fartclassNET.Project;
+using fartclassNET.UI;
+using fartclassNET.Util;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public partial class SettingsForm : IconForm
 	{

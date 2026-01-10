@@ -1,8 +1,8 @@
-﻿using System;
-using ReClassNET.Memory;
+using System;
+using fartclassNET.Memory;
 using System.Diagnostics.Contracts;
 
-namespace ReClassNET.Debugger
+namespace fartclassNET.Debugger
 {
 	public sealed class SoftwareBreakpoint : IBreakpoint
 	{

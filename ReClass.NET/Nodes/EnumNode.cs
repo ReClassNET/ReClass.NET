@@ -2,13 +2,13 @@ using System;
 using System.Diagnostics.Contracts;
 using System.Drawing;
 using System.Text;
-using ReClassNET.Controls;
-using ReClassNET.Extensions;
-using ReClassNET.Memory;
-using ReClassNET.Project;
-using ReClassNET.UI;
+using fartclassNET.Controls;
+using fartclassNET.Extensions;
+using fartclassNET.Memory;
+using fartclassNET.Project;
+using fartclassNET.UI;
 
-namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	public class EnumNode : BaseNode
 	{

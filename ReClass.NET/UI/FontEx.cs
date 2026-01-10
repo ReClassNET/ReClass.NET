@@ -1,6 +1,6 @@
-﻿using System.Drawing;
+using System.Drawing;
 
-namespace ReClassNET.UI
+namespace fartclassNET.UI
 {
 	public class FontEx
 	{

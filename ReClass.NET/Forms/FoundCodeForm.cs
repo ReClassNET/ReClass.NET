@@ -5,13 +5,13 @@ using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Windows.Forms;
-using ReClassNET.Debugger;
-using ReClassNET.Extensions;
-using ReClassNET.Memory;
-using ReClassNET.Nodes;
-using ReClassNET.UI;
+using fartclassNET.Debugger;
+using fartclassNET.Extensions;
+using fartclassNET.Memory;
+using fartclassNET.Nodes;
+using fartclassNET.UI;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public partial class FoundCodeForm : IconForm
 	{
@@ -101,7 +101,7 @@ namespace ReClassNET.Forms
 
 			sb.AppendLine();
 
-#if RECLASSNET64
+#if fartclassNET64
 			sb.AppendLine($"RAX = {info.DebugInfo.Registers.Rax.ToString(Constants.AddressHexFormat)}");
 			sb.AppendLine($"RBX = {info.DebugInfo.Registers.Rbx.ToString(Constants.AddressHexFormat)}");
 			sb.AppendLine($"RCX = {info.DebugInfo.Registers.Rcx.ToString(Constants.AddressHexFormat)}");

@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using System.Diagnostics.Contracts;
 using System.IO;
 
-namespace ReClassNET.Memory
+namespace fartclassNET.Memory
 {
 	public static class Dumper
 	{

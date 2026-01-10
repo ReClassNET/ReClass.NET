@@ -1,9 +1,9 @@
 using System.Drawing;
 using NFluent;
-using ReClassNET.UI;
+using fartclassNET.UI;
 using Xunit;
 
-namespace ReClass.NET_Tests.UI
+namespace fartclass.NET_Tests.UI
 {
 	public class DpiUtilTest
 	{

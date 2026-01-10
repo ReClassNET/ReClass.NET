@@ -3,12 +3,12 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Diagnostics.Contracts;
 using System.Drawing;
-using ReClassNET.Controls;
-using ReClassNET.Extensions;
-using ReClassNET.UI;
-using ReClassNET.Util;
+using fartclassNET.Controls;
+using fartclassNET.Extensions;
+using fartclassNET.UI;
+using fartclassNET.Util;
 
-namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	public delegate void NodeEventHandler(BaseNode sender);
 

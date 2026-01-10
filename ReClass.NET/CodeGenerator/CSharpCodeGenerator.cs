@@ -4,12 +4,12 @@ using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.IO;
 using System.Linq;
-using ReClassNET.Extensions;
-using ReClassNET.Logger;
-using ReClassNET.Nodes;
-using ReClassNET.Project;
+using fartclassNET.Extensions;
+using fartclassNET.Logger;
+using fartclassNET.Nodes;
+using fartclassNET.Project;
 
-namespace ReClassNET.CodeGenerator
+namespace fartclassNET.CodeGenerator
 {
 	public class CSharpCodeGenerator : ICodeGenerator
 	{

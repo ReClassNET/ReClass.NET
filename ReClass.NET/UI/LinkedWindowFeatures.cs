@@ -2,13 +2,13 @@ using System;
 using System.Diagnostics.Contracts;
 using System.Linq;
 using System.Windows.Forms;
-using ReClassNET.Debugger;
-using ReClassNET.Forms;
-using ReClassNET.MemoryScanner;
-using ReClassNET.MemoryScanner.Comparer;
-using ReClassNET.Nodes;
+using fartclassNET.Debugger;
+using fartclassNET.Forms;
+using fartclassNET.MemoryScanner;
+using fartclassNET.MemoryScanner.Comparer;
+using fartclassNET.Nodes;
 
-namespace ReClassNET.UI
+namespace fartclassNET.UI
 {
 	public class LinkedWindowFeatures
 	{

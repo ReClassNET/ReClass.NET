@@ -1,10 +1,10 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Diagnostics.Contracts;
 using System.Linq;
 
-namespace ReClassNET.Extensions
+namespace fartclassNET.Extensions
 {
 	public static class EnumerableExtension
 	{

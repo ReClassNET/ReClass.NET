@@ -1,8 +1,8 @@
 using System;
 using System.Drawing;
-using ReClassNET.Controls;
+using fartclassNET.Controls;
 
-namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	public class ArrayNode : BaseWrapperArrayNode
 	{

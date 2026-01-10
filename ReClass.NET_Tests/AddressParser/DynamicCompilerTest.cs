@@ -1,6 +1,6 @@
-﻿using ReClassNET.AddressParser;
+using fartclassNET.AddressParser;
 
-namespace ReClass.NET_Tests.AddressParser
+namespace fartclass.NET_Tests.AddressParser
 {
 	public class DynamicCompilerTest : ExecutorTest
 	{

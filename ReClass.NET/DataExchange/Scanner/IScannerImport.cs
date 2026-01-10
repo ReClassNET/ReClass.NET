@@ -1,10 +1,10 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
-using ReClassNET.Logger;
-using ReClassNET.MemoryScanner;
+using fartclassNET.Logger;
+using fartclassNET.MemoryScanner;
 
-namespace ReClassNET.DataExchange.Scanner
+namespace fartclassNET.DataExchange.Scanner
 {
 	[ContractClass(typeof(ScannerImportContract))]
 	public interface IScannerImport

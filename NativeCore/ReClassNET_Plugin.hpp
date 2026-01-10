@@ -167,7 +167,7 @@ struct ExceptionDebugInfo
 
 	struct RegisterInfo
 	{
-#ifdef RECLASSNET64
+#ifdef fartclassNET64
 		RC_Pointer Rax;
 		RC_Pointer Rbx;
 		RC_Pointer Rcx;

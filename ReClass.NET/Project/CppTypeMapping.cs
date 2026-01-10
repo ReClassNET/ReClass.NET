@@ -1,7 +1,7 @@
 using System.Xml.Linq;
-using ReClassNET.Util;
+using fartclassNET.Util;
 
-namespace ReClassNET.Project
+namespace fartclassNET.Project
 {
 	public class CppTypeMapping
 	{

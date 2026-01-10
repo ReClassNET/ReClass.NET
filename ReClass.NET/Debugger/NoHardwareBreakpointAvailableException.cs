@@ -1,6 +1,6 @@
-﻿using System;
+using System;
 
-namespace ReClassNET.Debugger
+namespace fartclassNET.Debugger
 {
 	public class NoHardwareBreakpointAvailableException : Exception
 	{

@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace ReClassNET.Project
+namespace fartclassNET.Project
 {
 	public class EnumDescription
 	{

@@ -1,9 +1,9 @@
-﻿using System;
+using System;
 using System.Diagnostics;
 using System.Windows.Forms;
-using ReClassNET.UI;
+using fartclassNET.UI;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public partial class AboutForm : IconForm
 	{
@@ -11,7 +11,7 @@ namespace ReClassNET.Forms
 		{
 			InitializeComponent();
 
-			bannerBox.Icon = Properties.Resources.ReClassNet.ToBitmap();
+			bannerBox.Icon = Properties.Resources.fartclassNet.ToBitmap();
 			bannerBox.Title = Constants.ApplicationName;
 			bannerBox.Text = $"Version: {Constants.ApplicationVersion}";
 

@@ -5,12 +5,12 @@ using System.IO;
 using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
-using ReClassNET.Extensions;
-using ReClassNET.Memory;
-using ReClassNET.MemoryScanner.Comparer;
-using ReClassNET.Util;
+using fartclassNET.Extensions;
+using fartclassNET.Memory;
+using fartclassNET.MemoryScanner.Comparer;
+using fartclassNET.Util;
 
-namespace ReClassNET.MemoryScanner
+namespace fartclassNET.MemoryScanner
 {
 	public class Scanner : IDisposable
 	{

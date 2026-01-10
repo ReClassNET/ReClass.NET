@@ -1,9 +1,9 @@
-﻿using System;
+using System;
 using System.Diagnostics.Contracts;
-using ReClassNET.Extensions;
-using ReClassNET.Memory;
+using fartclassNET.Extensions;
+using fartclassNET.Memory;
 
-namespace ReClassNET.AddressParser
+namespace fartclassNET.AddressParser
 {
 	public class Interpreter : IExecutor
 	{

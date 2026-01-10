@@ -1,4 +1,4 @@
-﻿namespace ReClassNET.MemoryScanner
+namespace fartclassNET.MemoryScanner
 {
 	public enum ScanRoundMode
 	{

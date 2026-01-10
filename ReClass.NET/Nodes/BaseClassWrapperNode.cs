@@ -1,4 +1,4 @@
-﻿namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	public abstract class BaseClassWrapperNode : BaseWrapperNode
 	{

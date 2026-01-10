@@ -5,13 +5,13 @@ using System.IO;
 using System.IO.Compression;
 using System.Linq;
 using System.Xml.Linq;
-using ReClassNET.Logger;
-using ReClassNET.Nodes;
-using ReClassNET.Project;
+using fartclassNET.Logger;
+using fartclassNET.Nodes;
+using fartclassNET.Project;
 
-namespace ReClassNET.DataExchange.ReClass
+namespace fartclassNET.DataExchange.fartclass
 {
-	public partial class ReClassNetFile
+	public partial class fartclassNetFile
 	{
 		public void Save(string filePath, ILogger logger)
 		{
@@ -183,7 +183,7 @@ namespace ReClassNET.DataExchange.ReClass
 			Contract.Requires(Contract.ForAll(nodes, n => n != null));
 			Contract.Requires(logger != null);
 
-			using var project = new ReClassNetProject();
+			using var project = new fartclassNetProject();
 
 			void RecursiveAddClasses(BaseNode node)
 			{
@@ -235,7 +235,7 @@ namespace ReClassNET.DataExchange.ReClass
 				}
 			}
 
-			var file = new ReClassNetFile(project);
+			var file = new fartclassNetFile(project);
 			file.Save(output, logger);
 		}
 	}

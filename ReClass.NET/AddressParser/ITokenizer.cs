@@ -1,4 +1,4 @@
-namespace ReClassNET.AddressParser
+namespace fartclassNET.AddressParser
 {
 	public interface ITokenizer
 	{

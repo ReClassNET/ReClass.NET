@@ -1,6 +1,6 @@
-using ReClassNET.Controls;
+using fartclassNET.Controls;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	partial class EnumSelectionForm
 	{
@@ -91,7 +91,7 @@ namespace ReClassNET.Forms
 			// bannerBox
 			// 
 			this.bannerBox.Dock = System.Windows.Forms.DockStyle.Top;
-			this.bannerBox.Icon = global::ReClassNET.Properties.Resources.B16x16_Class_Type;
+			this.bannerBox.Icon = global::fartclassNET.Properties.Resources.B16x16_Class_Type;
 			this.bannerBox.Location = new System.Drawing.Point(0, 0);
 			this.bannerBox.Name = "bannerBox";
 			this.bannerBox.Size = new System.Drawing.Size(516, 48);
@@ -102,7 +102,7 @@ namespace ReClassNET.Forms
 			// addEnumIconButton
 			// 
 			this.addEnumIconButton.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-			this.addEnumIconButton.Image = global::ReClassNET.Properties.Resources.B16x16_Button_Add;
+			this.addEnumIconButton.Image = global::fartclassNET.Properties.Resources.B16x16_Button_Add;
 			this.addEnumIconButton.Location = new System.Drawing.Point(456, 59);
 			this.addEnumIconButton.Name = "addEnumIconButton";
 			this.addEnumIconButton.Pressed = false;
@@ -115,7 +115,7 @@ namespace ReClassNET.Forms
 			// 
 			this.removeEnumIconButton.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
 			this.removeEnumIconButton.Enabled = false;
-			this.removeEnumIconButton.Image = global::ReClassNET.Properties.Resources.B16x16_Button_Remove;
+			this.removeEnumIconButton.Image = global::fartclassNET.Properties.Resources.B16x16_Button_Remove;
 			this.removeEnumIconButton.Location = new System.Drawing.Point(481, 59);
 			this.removeEnumIconButton.Name = "removeEnumIconButton";
 			this.removeEnumIconButton.Pressed = false;
@@ -128,7 +128,7 @@ namespace ReClassNET.Forms
 			// 
 			this.editEnumIconButton.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
 			this.editEnumIconButton.Enabled = false;
-			this.editEnumIconButton.Image = global::ReClassNET.Properties.Resources.B16x16_Custom_Type;
+			this.editEnumIconButton.Image = global::fartclassNET.Properties.Resources.B16x16_Custom_Type;
 			this.editEnumIconButton.Location = new System.Drawing.Point(431, 59);
 			this.editEnumIconButton.Name = "editEnumIconButton";
 			this.editEnumIconButton.Pressed = false;
@@ -154,7 +154,7 @@ namespace ReClassNET.Forms
 			this.Controls.Add(this.bannerBox);
 			this.Name = "EnumSelectionForm";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-			this.Text = "ReClass.NET - Enum Selection";
+			this.Text = "fartclass.NET - Enum Selection";
 			((System.ComponentModel.ISupportInitialize)(this.bannerBox)).EndInit();
 			this.ResumeLayout(false);
 			this.PerformLayout();

@@ -2,10 +2,10 @@ using System;
 using System.Diagnostics.Contracts;
 using System.Drawing;
 using System.Linq;
-using ReClassNET.Controls;
-using ReClassNET.UI;
+using fartclassNET.Controls;
+using fartclassNET.UI;
 
-namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	public delegate void ClassCreatedEventHandler(ClassNode node);
 
@@ -13,7 +13,7 @@ namespace ReClassNET.Nodes
 	{
 		public static event ClassCreatedEventHandler ClassCreated;
 
-#if RECLASSNET64
+#if fartclassNET64
 		public static IntPtr DefaultAddress { get; } = (IntPtr)0x140000000;
 		public static string DefaultAddressFormula { get; } = "140000000";
 #else

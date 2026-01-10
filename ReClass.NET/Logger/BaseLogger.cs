@@ -1,8 +1,8 @@
-﻿using Microsoft.SqlServer.MessageBox;
+using Microsoft.SqlServer.MessageBox;
 using System;
 using System.Diagnostics.Contracts;
 
-namespace ReClassNET.Logger
+namespace fartclassNET.Logger
 {
 	public abstract class BaseLogger : ILogger
 	{

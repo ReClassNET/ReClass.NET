@@ -2,9 +2,9 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Threading;
-using ReClassNET.MemoryScanner.Comparer;
+using fartclassNET.MemoryScanner.Comparer;
 
-namespace ReClassNET.MemoryScanner
+namespace fartclassNET.MemoryScanner
 {
 	internal class SimpleScannerWorker : IScannerWorker
 	{

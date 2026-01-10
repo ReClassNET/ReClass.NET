@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using System.Diagnostics.Contracts;
-using ReClassNET.Memory;
+using fartclassNET.Memory;
 
-namespace ReClassNET.Debugger
+namespace fartclassNET.Debugger
 {
 	public delegate void BreakpointHandler(IBreakpoint breakpoint, ref DebugEvent evt);
 

@@ -1,12 +1,12 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Xml.Linq;
 using NFluent;
-using ReClassNET.Util;
+using fartclassNET.Util;
 using Xunit;
 
-namespace ReClass.NET_Tests.Util
+namespace fartclass.NET_Tests.Util
 {
 	public class CustomDataMapTest
 	{

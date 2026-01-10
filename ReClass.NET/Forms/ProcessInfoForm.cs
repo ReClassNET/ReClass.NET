@@ -7,11 +7,11 @@ using System.IO;
 using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using ReClassNET.Memory;
-using ReClassNET.Native;
-using ReClassNET.UI;
+using fartclassNET.Memory;
+using fartclassNET.Native;
+using fartclassNET.UI;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public partial class ProcessInfoForm : IconForm
 	{

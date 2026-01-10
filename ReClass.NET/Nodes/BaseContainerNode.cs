@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 
-namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	public abstract class BaseContainerNode : BaseNode
 	{
@@ -215,7 +215,7 @@ namespace ReClassNET.Nodes
 		{
 			Contract.Requires(size > 0);
 
-#if RECLASSNET64
+#if fartclassNET64
 			if (size >= 8)
 			{
 				return new Hex64Node();

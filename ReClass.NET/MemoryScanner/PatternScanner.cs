@@ -1,11 +1,11 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Runtime.InteropServices;
-using ReClassNET.Core;
-using ReClassNET.Memory;
+using fartclassNET.Core;
+using fartclassNET.Memory;
 
-namespace ReClassNET.MemoryScanner
+namespace fartclassNET.MemoryScanner
 {
 	public class PatternScanner
 	{

@@ -1,13 +1,13 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Drawing;
 using System.Globalization;
 using System.Linq;
 using System.Xml.Linq;
-using ReClassNET.Extensions;
+using fartclassNET.Extensions;
 
-namespace ReClassNET.Util
+namespace fartclassNET.Util
 {
 	public static class XElementSerializer
 	{

@@ -1,12 +1,12 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Linq;
 using System.Runtime.InteropServices;
-using ReClassNET.Core;
-using ReClassNET.Extensions;
+using fartclassNET.Core;
+using fartclassNET.Extensions;
 
-namespace ReClassNET.Memory
+namespace fartclassNET.Memory
 {
 	public class Disassembler
 	{

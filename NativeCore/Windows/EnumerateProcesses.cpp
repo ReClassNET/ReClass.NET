@@ -34,7 +34,7 @@ Platform GetProcessPlatform(HANDLE process)
 				return isWow64 ? Platform::X86 : Platform::X64;
 			}
 
-#ifdef RECLASSNET64
+#ifdef fartclassNET64
 			return Platform::X64;
 #else
 			return Platform::X86;
@@ -63,7 +63,7 @@ void RC_CallConv EnumerateProcesses(EnumerateProcessCallback callbackProcess)
 				if (IsProcessValid(process))
 				{
 					const auto platform = GetProcessPlatform(process);
-#ifdef RECLASSNET64
+#ifdef fartclassNET64
 					if (platform == Platform::X64)
 #else
 					if (platform == Platform::X86)

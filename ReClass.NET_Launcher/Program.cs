@@ -1,13 +1,13 @@
-﻿using System;
+using System;
 using System.Diagnostics;
 using System.IO;
 using System.Windows.Forms;
-using ReClassNET;
-using ReClassNET.DataExchange.ReClass;
-using ReClassNET.Native;
-using ReClassNET.Util;
+using fartclassNET;
+using fartclassNET.DataExchange.fartclass;
+using fartclassNET.Native;
+using fartclassNET.Util;
 
-namespace ReClassNET_Launcher
+namespace fartclassNET_Launcher
 {
 	static class Program
 	{
@@ -19,13 +19,13 @@ namespace ReClassNET_Launcher
 			// Register the files with the launcher.
 			if (commandLineArgs[Constants.CommandLineOptions.FileExtRegister] != null)
 			{
-				NativeMethods.RegisterExtension(ReClassNetFile.FileExtension, ReClassNetFile.FileExtensionId, PathUtil.ExecutablePath, Constants.ApplicationName);
+				NativeMethods.RegisterExtension(fartclassNetFile.FileExtension, fartclassNetFile.FileExtensionId, PathUtil.ExecutablePath, Constants.ApplicationName);
 
 				return;
 			}
 			if (commandLineArgs[Constants.CommandLineOptions.FileExtUnregister] != null)
 			{
-				NativeMethods.UnregisterExtension(ReClassNetFile.FileExtension, ReClassNetFile.FileExtensionId);
+				NativeMethods.UnregisterExtension(fartclassNetFile.FileExtension, fartclassNetFile.FileExtensionId);
 
 				return;
 			}
@@ -37,7 +37,7 @@ namespace ReClassNET_Launcher
 			{
 				try
 				{
-					is64Bit = ReClassNetFile.ReadPlatform(commandLineArgs.FileName) == "x64";
+					is64Bit = fartclassNetFile.ReadPlatform(commandLineArgs.FileName) == "x64";
 				}
 				catch (Exception)
 				{
@@ -45,7 +45,7 @@ namespace ReClassNET_Launcher
 				}
 			}
 
-			// And finally start the real ReClass.NET.
+			// And finally start the real fartclass.NET.
 			var applicationPath = Path.Combine(PathUtil.ExecutableFolderPath, is64Bit ? "x64" : "x86", Constants.ApplicationExecutableName);
 
 			try

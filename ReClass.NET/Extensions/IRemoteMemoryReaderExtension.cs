@@ -1,10 +1,10 @@
 using System;
 using System.Diagnostics.Contracts;
 using System.Text;
-using ReClassNET.Memory;
-using ReClassNET.MemoryScanner;
+using fartclassNET.Memory;
+using fartclassNET.MemoryScanner;
 
-namespace ReClassNET.Extensions
+namespace fartclassNET.Extensions
 {
 	public static class IRemoteMemoryReaderExtension
 	{
@@ -80,7 +80,7 @@ namespace ReClassNET.Extensions
 
 		public static IntPtr ReadRemoteIntPtr(this IRemoteMemoryReader reader, IntPtr address)
 		{
-#if RECLASSNET64
+#if fartclassNET64
 			return (IntPtr)reader.ReadRemoteInt64(address);
 #else
 			return (IntPtr)reader.ReadRemoteInt32(address);

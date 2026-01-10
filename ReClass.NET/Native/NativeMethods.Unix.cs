@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using System.Drawing;
 using System.Runtime.InteropServices;
 
-namespace ReClassNET.Native
+namespace fartclassNET.Native
 {
 	internal class NativeMethodsUnix : INativeMethods
 	{

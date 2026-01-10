@@ -1,10 +1,10 @@
-﻿using System;
+using System;
 using NFluent;
-using ReClassNET.MemoryScanner;
-using ReClassNET.MemoryScanner.Comparer;
+using fartclassNET.MemoryScanner;
+using fartclassNET.MemoryScanner.Comparer;
 using Xunit;
 
-namespace ReClass.NET_Tests.MemoryScanner.Comparer
+namespace fartclass.NET_Tests.MemoryScanner.Comparer
 {
 	public class ByteMemoryComparerTest
 	{

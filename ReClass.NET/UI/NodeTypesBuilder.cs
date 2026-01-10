@@ -4,11 +4,11 @@ using System.Diagnostics.Contracts;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
-using ReClassNET.Controls;
-using ReClassNET.Nodes;
-using ReClassNET.Plugins;
+using fartclassNET.Controls;
+using fartclassNET.Nodes;
+using fartclassNET.Plugins;
 
-namespace ReClassNET.UI
+namespace fartclassNET.UI
 {
 	internal static class NodeTypesBuilder
 	{

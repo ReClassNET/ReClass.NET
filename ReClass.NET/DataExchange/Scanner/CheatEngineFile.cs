@@ -1,13 +1,13 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
 using System.Text;
 using System.Xml.Linq;
-using ReClassNET.Logger;
-using ReClassNET.MemoryScanner;
+using fartclassNET.Logger;
+using fartclassNET.MemoryScanner;
 
-namespace ReClassNET.DataExchange.Scanner
+namespace fartclassNET.DataExchange.Scanner
 {
 	public class CheatEngineFile : IScannerImport
 	{

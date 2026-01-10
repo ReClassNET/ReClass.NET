@@ -1,4 +1,4 @@
-﻿namespace ReClassNET.Debugger
+namespace fartclassNET.Debugger
 {
 	public partial class RemoteDebugger
 	{

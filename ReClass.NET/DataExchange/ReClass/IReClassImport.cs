@@ -1,17 +1,17 @@
-﻿using System;
+using System;
 using System.Diagnostics.Contracts;
-using ReClassNET.Logger;
+using fartclassNET.Logger;
 
-namespace ReClassNET.DataExchange.ReClass
+namespace fartclassNET.DataExchange.fartclass
 {
-	[ContractClass(typeof(ReClassImportContract))]
-	public interface IReClassImport
+	[ContractClass(typeof(fartclassImportContract))]
+	public interface IfartclassImport
 	{
 		void Load(string filePath, ILogger logger);
 	}
 
-	[ContractClassFor(typeof(IReClassImport))]
-	internal abstract class ReClassImportContract : IReClassImport
+	[ContractClassFor(typeof(IfartclassImport))]
+	internal abstract class fartclassImportContract : IfartclassImport
 	{
 		public void Load(string filePath, ILogger logger)
 		{

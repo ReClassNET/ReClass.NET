@@ -1,10 +1,10 @@
 using System;
 using System.Collections.Generic;
 using System.Drawing;
-using ReClassNET.Controls;
-using ReClassNET.Nodes;
+using fartclassNET.Controls;
+using fartclassNET.Nodes;
 
-namespace ReClassNET.DataExchange.ReClass.Legacy
+namespace fartclassNET.DataExchange.fartclass.Legacy
 {
 	public class CustomNode : BaseNode
 	{
@@ -30,7 +30,7 @@ namespace ReClassNET.DataExchange.ReClass.Legacy
 			while (size != 0)
 			{
 				BaseNode paddingNode;
-#if RECLASSNET64
+#if fartclassNET64
 				if (size >= 8)
 				{
 					paddingNode = new Hex64Node();

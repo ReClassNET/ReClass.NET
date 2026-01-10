@@ -1,9 +1,9 @@
-﻿using System;
+using System;
 using System.Drawing;
-using ReClassNET.Memory;
-using ReClassNET.Nodes;
+using fartclassNET.Memory;
+using fartclassNET.Nodes;
 
-namespace ReClassNET.UI
+namespace fartclassNET.UI
 {
 	public enum HotSpotType
 	{

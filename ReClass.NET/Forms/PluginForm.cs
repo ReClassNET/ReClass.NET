@@ -4,10 +4,10 @@ using System.Diagnostics.Contracts;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
-using ReClassNET.Plugins;
-using ReClassNET.UI;
+using fartclassNET.Plugins;
+using fartclassNET.UI;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public partial class PluginForm : IconForm
 	{

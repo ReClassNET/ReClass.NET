@@ -1,6 +1,6 @@
-﻿using System;
+using System;
 
-namespace ReClassNET.Memory
+namespace fartclassNET.Memory
 {
 	public enum SectionCategory
 	{

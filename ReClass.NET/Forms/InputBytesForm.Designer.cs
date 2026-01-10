@@ -1,4 +1,4 @@
-﻿namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	partial class InputBytesForm
 	{

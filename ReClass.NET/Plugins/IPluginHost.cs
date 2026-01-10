@@ -1,28 +1,28 @@
 using System;
 using System.Diagnostics.Contracts;
 using System.Resources;
-using ReClassNET.Forms;
-using ReClassNET.Logger;
-using ReClassNET.Memory;
+using fartclassNET.Forms;
+using fartclassNET.Logger;
+using fartclassNET.Memory;
 
-namespace ReClassNET.Plugins
+namespace fartclassNET.Plugins
 {
 	[ContractClass(typeof(PluginHostContract))]
 	public interface IPluginHost
 	{
-		/// <summary>Gets the main window of ReClass.NET.</summary>
+		/// <summary>Gets the main window of fartclass.NET.</summary>
 		MainForm MainWindow { get; }
 
-		/// <summary>Gets the resources of ReClass.NET.</summary>
+		/// <summary>Gets the resources of fartclass.NET.</summary>
 		ResourceManager Resources { get; }
 
-		/// <summary>Gets the process ReClass.NET is attached to.</summary>
+		/// <summary>Gets the process fartclass.NET is attached to.</summary>
 		RemoteProcess Process { get; }
 
-		/// <summary>Gets the logger ReClass.NET is using.</summary>
+		/// <summary>Gets the logger fartclass.NET is using.</summary>
 		ILogger Logger { get; }
 
-		/// <summary>Gets the settings ReClass.NET is using.</summary>
+		/// <summary>Gets the settings fartclass.NET is using.</summary>
 		Settings Settings { get; }
 	}
 

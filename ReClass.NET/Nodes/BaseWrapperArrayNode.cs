@@ -1,9 +1,9 @@
 using System;
 using System.Drawing;
-using ReClassNET.Controls;
-using ReClassNET.UI;
+using fartclassNET.Controls;
+using fartclassNET.UI;
 
-namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	public abstract class BaseWrapperArrayNode : BaseWrapperNode
 	{

@@ -1,10 +1,10 @@
-﻿using System;
+using System;
 using System.Runtime.InteropServices;
-using ReClassNET.Debugger;
-using ReClassNET.Extensions;
-using ReClassNET.Native;
+using fartclassNET.Debugger;
+using fartclassNET.Extensions;
+using fartclassNET.Native;
 
-namespace ReClassNET.Core
+namespace fartclassNET.Core
 {
 	public class NativeCoreWrapper : ICoreProcessFunctions
 	{

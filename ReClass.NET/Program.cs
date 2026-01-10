@@ -4,15 +4,15 @@ using System.Drawing;
 using System.Globalization;
 using System.Windows.Forms;
 using Microsoft.SqlServer.MessageBox;
-using ReClassNET.Core;
-using ReClassNET.Forms;
-using ReClassNET.Logger;
-using ReClassNET.Memory;
-using ReClassNET.Native;
-using ReClassNET.UI;
-using ReClassNET.Util;
+using fartclassNET.Core;
+using fartclassNET.Forms;
+using fartclassNET.Logger;
+using fartclassNET.Memory;
+using fartclassNET.Native;
+using fartclassNET.UI;
+using fartclassNET.Util;
 
-namespace ReClassNET
+namespace fartclassNET
 {
 	public static class Program
 	{

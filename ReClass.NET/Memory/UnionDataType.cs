@@ -1,7 +1,7 @@
 using System;
 using System.Runtime.InteropServices;
 
-namespace ReClassNET.Memory
+namespace fartclassNET.Memory
 {
 	[StructLayout(LayoutKind.Explicit)]
 	public struct UInt8Data
@@ -56,7 +56,7 @@ namespace ReClassNET.Memory
 		public long LongValue;
 
 		public IntPtr IntPtr =>
-#if RECLASSNET64
+#if fartclassNET64
 			(IntPtr)LongValue;
 #else
 			unchecked((IntPtr)(int)LongValue);
@@ -66,7 +66,7 @@ namespace ReClassNET.Memory
 		public ulong ULongValue;
 
 		public UIntPtr UIntPtr =>
-#if RECLASSNET64
+#if fartclassNET64
 			(UIntPtr)ULongValue;
 #else
 			unchecked((UIntPtr)(uint)ULongValue);

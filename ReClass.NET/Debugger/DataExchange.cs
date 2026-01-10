@@ -1,7 +1,7 @@
-﻿using System;
+using System;
 using System.Runtime.InteropServices;
 
-namespace ReClassNET.Debugger
+namespace fartclassNET.Debugger
 {
 	[StructLayout(LayoutKind.Sequential, Pack = 1)]
 	public struct ExceptionDebugInfo
@@ -15,7 +15,7 @@ namespace ReClassNET.Debugger
 		[StructLayout(LayoutKind.Sequential, Pack = 1)]
 		public struct RegisterInfo
 		{
-#if RECLASSNET64
+#if fartclassNET64
 			public IntPtr Rax;
 			public IntPtr Rbx;
 			public IntPtr Rcx;

@@ -1,11 +1,11 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
-using ReClassNET.Logger;
-using ReClassNET.Nodes;
-using ReClassNET.Project;
+using fartclassNET.Logger;
+using fartclassNET.Nodes;
+using fartclassNET.Project;
 
-namespace ReClassNET.CodeGenerator
+namespace fartclassNET.CodeGenerator
 {
 	[ContractClass(typeof(CodeGeneratorContract))]
 	public interface ICodeGenerator

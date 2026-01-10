@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
-using ReClassNET.Extensions;
+using fartclassNET.Extensions;
 
-namespace ReClassNET.Util
+namespace fartclassNET.Util
 {
 	public class IntPtrComparer : IComparer<IntPtr>
 	{

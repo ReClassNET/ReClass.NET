@@ -1,7 +1,7 @@
-﻿using System;
-using ReClassNET.Memory;
+using System;
+using fartclassNET.Memory;
 
-namespace ReClassNET.AddressParser
+namespace fartclassNET.AddressParser
 {
 	public interface IExecutor
 	{

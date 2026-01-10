@@ -1,4 +1,4 @@
-namespace ReClassNET.MemoryScanner.Comparer
+namespace fartclassNET.MemoryScanner.Comparer
 {
 	public interface IScanComparer
 	{

@@ -1,11 +1,11 @@
-# ReClass.NET
-This is a port of ReClass to the .NET platform with lots of additional features.
+# fartclass.NET
+This is a port of fartclass to the .NET platform with lots of additional features.
 
 ![](https://abload.de/img/main4hsbj.jpg)
 
 ## Features
 - Support for x86 / x64
-- File import from ReClass 2007-2016 and ReClass QT
+- File import from fartclass 2007-2016 and fartclass QT
 - Memory Nodes
   - Arrays and Pointers to every other node types
   - Hex 8 / 16 / 32 / 64
@@ -25,7 +25,7 @@ This is a port of ReClass to the .NET platform with lots of additional features.
 - Automatic Node Dissection
 - Highlight changed memory
 - Pointer Preview
-- Copy / Paste Support across ReClass.NET instances
+- Copy / Paste Support across fartclass.NET instances
 - Display types from Debug Symbols (*.pdb)
 - Display Runtime Type Informations (RTTI)
 - Control the remote process: start / stop / kill
@@ -42,24 +42,24 @@ This is a port of ReClass to the .NET platform with lots of additional features.
 - Plugin Support
   - Plugins can be written in different languages (example: C++, C++/CLI, C#)
   - Plugins can provide custom methods to access an other process (example: use a driver)
-  - Plugins can interact with the ReClass.NET windows
+  - Plugins can interact with the fartclass.NET windows
   - Plugins can provide node infos which will be displayed (example: class informations for Frostbite games)
   - Plugins can implement custom nodes with load/save and code generation support
 
 ## Plugins
-- [Sample Plugins](https://github.com/ReClassNET/ReClass.NET-SamplePlugin)
-- [Frostbite Plugin](https://github.com/ReClassNET/ReClass.NET-FrostbitePlugin)
-- [MemoryPipe Plugin](https://github.com/ReClassNET/ReClass.NET-MemoryPipePlugin)
-- [LoadBinary Plugin](https://github.com/ReClassNET/ReClass.NET-LoadBinaryPlugin)
-- [Handle Abuser Plugin](https://github.com/ReClassNET/ReClass.NET-HandleAbuser)
+- [Sample Plugins](https://github.com/fartclassNET/fartclass.NET-SamplePlugin)
+- [Frostbite Plugin](https://github.com/fartclassNET/fartclass.NET-FrostbitePlugin)
+- [MemoryPipe Plugin](https://github.com/fartclassNET/fartclass.NET-MemoryPipePlugin)
+- [LoadBinary Plugin](https://github.com/fartclassNET/fartclass.NET-LoadBinaryPlugin)
+- [Handle Abuser Plugin](https://github.com/fartclassNET/fartclass.NET-HandleAbuser)
 - Unreal Plugin (not available anymore) (by [DrP3pp3r](https://github.com/DrP3pp3r))
-- [DriverReader](https://github.com/niemand-sec/ReClass.NET-DriverReader) (by [Niemand](https://github.com/niemand-sec))
+- [DriverReader](https://github.com/niemand-sec/fartclass.NET-DriverReader) (by [Niemand](https://github.com/niemand-sec))
 
 To install a plugin just copy it in the "Plugins" folder.
-If you want to develop your own plugin just learn from the code of the [Sample Plugins](https://github.com/ReClassNET/ReClass.NET-SamplePlugin) and [Frostbite Plugin](https://github.com/ReClassNET/ReClass.NET-FrostbitePlugin) repositories. If you have developed a nice plugin, leave me a message and I will add it to the list above.
+If you want to develop your own plugin just learn from the code of the [Sample Plugins](https://github.com/fartclassNET/fartclass.NET-SamplePlugin) and [Frostbite Plugin](https://github.com/fartclassNET/fartclass.NET-FrostbitePlugin) repositories. If you have developed a nice plugin, leave me a message and I will add it to the list above.
 
 ## Installation
-Just download the [latest version](https://github.com/ReClassNET/ReClass.NET/releases) and start the x86 / x64 version or let the launcher decide.
+Just download the [latest version](https://github.com/fartclassNET/fartclass.NET/releases) and start the x86 / x64 version or let the launcher decide.
 
 ## Tips
 - Lots of elements have a context menu. Just right-click it and see what you can do there.
@@ -74,7 +74,7 @@ Just download the [latest version](https://github.com/ReClassNET/ReClass.NET/rel
   Valid operations are read ([..]), add (+), sub (-), mul (*) and div (/). Please note that all operations are integer calculations.
 
 ## Compiling
-If you want to compile ReClass.NET just fork the repository and open the ReClass.NET.sln file with Visual Studio 2019.
+If you want to compile fartclass.NET just fork the repository and open the fartclass.NET.sln file with Visual Studio 2019.
 Compile the project and copy the dependencies to the output folder.
 
 To compile the linux native core library, you need WSL [installed and configured](https://learn.microsoft.com/en-us/cpp/build/walkthrough-build-debug-wsl2). If you do not need linux support, simply unload the project in the Solution Explorer. If you want to build cross-platform (x86/x64) you have to install `g++-multilib` too.

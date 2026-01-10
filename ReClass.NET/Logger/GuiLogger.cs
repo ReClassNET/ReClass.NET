@@ -1,9 +1,9 @@
-﻿using System.Diagnostics.Contracts;
+using System.Diagnostics.Contracts;
 using System.Windows.Forms;
-using ReClassNET.Forms;
+using fartclassNET.Forms;
 using System;
 
-namespace ReClassNET.Logger
+namespace fartclassNET.Logger
 {
 	/// <summary>A logger which displays messages in a form.</summary>
 	public class GuiLogger : BaseLogger

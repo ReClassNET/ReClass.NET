@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using System.Runtime.InteropServices;
-using ReClassNET.Memory;
+using fartclassNET.Memory;
 
-namespace ReClassNET.Core
+namespace fartclassNET.Core
 {
 	public enum ProcessAccess
 	{

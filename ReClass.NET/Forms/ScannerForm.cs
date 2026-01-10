@@ -8,17 +8,17 @@ using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using ReClassNET.Controls;
-using ReClassNET.DataExchange.Scanner;
-using ReClassNET.Extensions;
-using ReClassNET.Logger;
-using ReClassNET.Memory;
-using ReClassNET.MemoryScanner;
-using ReClassNET.MemoryScanner.Comparer;
-using ReClassNET.UI;
-using ReClassNET.Util;
+using fartclassNET.Controls;
+using fartclassNET.DataExchange.Scanner;
+using fartclassNET.Extensions;
+using fartclassNET.Logger;
+using fartclassNET.Memory;
+using fartclassNET.MemoryScanner;
+using fartclassNET.MemoryScanner.Comparer;
+using fartclassNET.UI;
+using fartclassNET.Util;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public partial class ScannerForm : IconForm
 	{
@@ -210,8 +210,8 @@ namespace ReClassNET.Forms
 			using var ofd = new OpenFileDialog
 			{
 				CheckFileExists = true,
-				Filter = $"All Scanner Types |*{ReClassScanFile.FileExtension};*{CheatEngineFile.FileExtension};*{CrySearchFile.FileExtension}"
-				         + $"|{ReClassScanFile.FormatName} (*{ReClassScanFile.FileExtension})|*{ReClassScanFile.FileExtension}"
+				Filter = $"All Scanner Types |*{fartclassScanFile.FileExtension};*{CheatEngineFile.FileExtension};*{CrySearchFile.FileExtension}"
+				         + $"|{fartclassScanFile.FormatName} (*{fartclassScanFile.FileExtension})|*{fartclassScanFile.FileExtension}"
 				         + $"|{CheatEngineFile.FormatName} (*{CheatEngineFile.FileExtension})|*{CheatEngineFile.FileExtension}"
 				         + $"|{CrySearchFile.FormatName} (*{CrySearchFile.FileExtension})|*{CrySearchFile.FileExtension}"
 			};
@@ -221,8 +221,8 @@ namespace ReClassNET.Forms
 				IScannerImport import = null;
 				switch (Path.GetExtension(ofd.FileName)?.ToLower())
 				{
-					case ReClassScanFile.FileExtension:
-						import = new ReClassScanFile();
+					case fartclassScanFile.FileExtension:
+						import = new fartclassScanFile();
 						break;
 					case CheatEngineFile.FileExtension:
 						import = new CheatEngineFile();
@@ -247,7 +247,7 @@ namespace ReClassNET.Forms
 					}
 				}
 
-				if (import is ReClassScanFile)
+				if (import is fartclassScanFile)
 				{
 					addressFilePath = ofd.FileName;
 				}
@@ -278,7 +278,7 @@ namespace ReClassNET.Forms
 				return;
 			}
 
-			var file = new ReClassScanFile();
+			var file = new fartclassScanFile();
 			file.Save(addressListMemoryRecordList.Records, addressFilePath, Program.Logger);
 		}
 
@@ -291,8 +291,8 @@ namespace ReClassNET.Forms
 
 			using var sfd = new SaveFileDialog
 			{
-				DefaultExt = ReClassScanFile.FileExtension,
-				Filter = $"{ReClassScanFile.FormatName} (*{ReClassScanFile.FileExtension})|*{ReClassScanFile.FileExtension}"
+				DefaultExt = fartclassScanFile.FileExtension,
+				Filter = $"{fartclassScanFile.FormatName} (*{fartclassScanFile.FileExtension})|*{fartclassScanFile.FileExtension}"
 			};
 
 			if (sfd.ShowDialog() == DialogResult.OK)
@@ -656,7 +656,7 @@ namespace ReClassNET.Forms
 
 			long.TryParse(startAddressTextBox.Text, NumberStyles.HexNumber, null, out var startAddressVar);
 			long.TryParse(stopAddressTextBox.Text, NumberStyles.HexNumber, null, out var endAddressVar);
-#if RECLASSNET64
+#if fartclassNET64
 			settings.StartAddress = (IntPtr)startAddressVar;
 			settings.StopAddress = (IntPtr)endAddressVar;
 #else

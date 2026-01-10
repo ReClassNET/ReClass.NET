@@ -2,11 +2,11 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Linq;
-using ReClassNET.Extensions;
-using ReClassNET.Forms;
-using ReClassNET.Memory;
+using fartclassNET.Extensions;
+using fartclassNET.Forms;
+using fartclassNET.Memory;
 
-namespace ReClassNET.Debugger
+namespace fartclassNET.Debugger
 {
 	public partial class RemoteDebugger
 	{
@@ -130,7 +130,7 @@ namespace ReClassNET.Debugger
 
 			while (size > 0)
 			{
-#if RECLASSNET64
+#if fartclassNET64
 				if (size >= 8)
 				{
 					if (address.Mod(8) == 0)

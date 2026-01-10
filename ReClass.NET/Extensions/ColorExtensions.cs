@@ -1,8 +1,8 @@
-﻿using System.Diagnostics;
+using System.Diagnostics;
 using System.Diagnostics.Contracts;
 using System.Drawing;
 
-namespace ReClassNET.Extensions
+namespace fartclassNET.Extensions
 {
 	public static class ExtensionColor
 	{

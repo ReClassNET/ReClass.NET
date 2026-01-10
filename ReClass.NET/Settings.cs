@@ -1,8 +1,8 @@
-﻿using System.Drawing;
+using System.Drawing;
 using System.Text;
-using ReClassNET.Util;
+using fartclassNET.Util;
 
-namespace ReClassNET
+namespace fartclassNET
 {
 	public class Settings
 	{

@@ -1,14 +1,14 @@
-﻿using System;
+using System;
 using System.Diagnostics.Contracts;
 using System.IO;
 using System.IO.Compression;
 using System.Xml.Linq;
 
-namespace ReClassNET.DataExchange.ReClass
+namespace fartclassNET.DataExchange.fartclass
 {
-	public partial class ReClassNetFile
+	public partial class fartclassNetFile
 	{
-		/// <summary>Reads a platform from the ReClass.NET file.</summary>
+		/// <summary>Reads a platform from the fartclass.NET file.</summary>
 		/// <exception cref="FormatException">Thrown if the format of the file is incorrect.</exception>
 		/// <param name="path">Full path of the file.</param>
 		/// <returns>The platform as string.</returns>

@@ -7,17 +7,17 @@ using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using ReClassNET.CodeGenerator;
-using ReClassNET.Controls;
-using ReClassNET.DataExchange.ReClass;
-using ReClassNET.Extensions;
-using ReClassNET.Logger;
-using ReClassNET.Memory;
-using ReClassNET.Nodes;
-using ReClassNET.Project;
-using ReClassNET.UI;
+using fartclassNET.CodeGenerator;
+using fartclassNET.Controls;
+using fartclassNET.DataExchange.fartclass;
+using fartclassNET.Extensions;
+using fartclassNET.Logger;
+using fartclassNET.Memory;
+using fartclassNET.Nodes;
+using fartclassNET.Project;
+using fartclassNET.UI;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public partial class MainForm
 	{
@@ -73,7 +73,7 @@ namespace ReClassNET.Forms
 
 		/// <summary>Sets the current project.</summary>
 		/// <param name="newProject">The new project.</param>
-		public void SetProject(ReClassNetProject newProject)
+		public void SetProject(fartclassNetProject newProject)
 		{
 			Contract.Requires(newProject != null);
 
@@ -193,10 +193,10 @@ namespace ReClassNET.Forms
 			using var ofd = new OpenFileDialog
 			{
 				CheckFileExists = true,
-				Filter = $"All ReClass Types |*{ReClassNetFile.FileExtension};*{ReClassFile.FileExtension};*{ReClassQtFile.FileExtension}"
-				         + $"|{ReClassNetFile.FormatName} (*{ReClassNetFile.FileExtension})|*{ReClassNetFile.FileExtension}"
-				         + $"|{ReClassFile.FormatName} (*{ReClassFile.FileExtension})|*{ReClassFile.FileExtension}"
-				         + $"|{ReClassQtFile.FormatName} (*{ReClassQtFile.FileExtension})|*{ReClassQtFile.FileExtension}"
+				Filter = $"All fartclass Types |*{fartclassNetFile.FileExtension};*{fartclassFile.FileExtension};*{fartclassQtFile.FileExtension}"
+				         + $"|{fartclassNetFile.FormatName} (*{fartclassNetFile.FileExtension})|*{fartclassNetFile.FileExtension}"
+				         + $"|{fartclassFile.FormatName} (*{fartclassFile.FileExtension})|*{fartclassFile.FileExtension}"
+				         + $"|{fartclassQtFile.FormatName} (*{fartclassQtFile.FileExtension})|*{fartclassQtFile.FileExtension}"
 			};
 
 			if (ofd.ShowDialog() == DialogResult.OK)
@@ -213,12 +213,12 @@ namespace ReClassNET.Forms
 		{
 			Contract.Requires(path != null);
 
-			var project = new ReClassNetProject();
+			var project = new fartclassNetProject();
 
 			LoadProjectFromPath(path, ref project);
 
-			// If the file is a ReClass.NET file remember the path.
-			if (Path.GetExtension(path) == ReClassNetFile.FileExtension)
+			// If the file is a fartclass.NET file remember the path.
+			if (Path.GetExtension(path) == fartclassNetFile.FileExtension)
 			{
 				project.Path = path;
 			}
@@ -229,23 +229,23 @@ namespace ReClassNET.Forms
 		/// <summary>Loads the file into the given project.</summary>
 		/// <param name="path">Full pathname of the file.</param>
 		/// <param name="project">[in,out] The project.</param>
-		private static void LoadProjectFromPath(string path, ref ReClassNetProject project)
+		private static void LoadProjectFromPath(string path, ref fartclassNetProject project)
 		{
 			Contract.Requires(path != null);
 			Contract.Requires(project != null);
 			Contract.Ensures(Contract.ValueAtReturn(out project) != null);
 
-			IReClassImport import;
+			IfartclassImport import;
 			switch (Path.GetExtension(path)?.ToLower())
 			{
-				case ReClassNetFile.FileExtension:
-					import = new ReClassNetFile(project);
+				case fartclassNetFile.FileExtension:
+					import = new fartclassNetFile(project);
 					break;
-				case ReClassQtFile.FileExtension:
-					import = new ReClassQtFile(project);
+				case fartclassQtFile.FileExtension:
+					import = new fartclassQtFile(project);
 					break;
-				case ReClassFile.FileExtension:
-					import = new ReClassFile(project);
+				case fartclassFile.FileExtension:
+					import = new fartclassFile(project);
 					break;
 				default:
 					Program.Logger.Log(LogLevel.Error, $"The file '{path}' has an unknown type.");
@@ -359,13 +359,13 @@ namespace ReClassNET.Forms
 			var selectedNodes = memoryViewControl.GetSelectedNodes();
 			if (selectedNodes.Count > 0)
 			{
-				ReClassClipboard.Copy(selectedNodes.Select(h => h.Node), Program.Logger);
+				fartclassClipboard.Copy(selectedNodes.Select(h => h.Node), Program.Logger);
 			}
 		}
 
 		private void PasteNodeFromClipboardToSelection()
 		{
-			var (classNodes, nodes) = ReClassClipboard.Paste(CurrentProject, Program.Logger);
+			var (classNodes, nodes) = fartclassClipboard.Paste(CurrentProject, Program.Logger);
 			foreach (var pastedClassNode in classNodes)
 			{
 				if (!CurrentProject.ContainsClass(pastedClassNode.Uuid))

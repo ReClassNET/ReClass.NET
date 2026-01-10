@@ -2,9 +2,9 @@ using System;
 using System.ComponentModel;
 using System.Drawing;
 using System.Windows.Forms;
-using ReClassNET.UI;
+using fartclassNET.UI;
 
-namespace ReClassNET.Controls
+namespace fartclassNET.Controls
 {
 	public class HotSpotTextBox : TextBox
 	{

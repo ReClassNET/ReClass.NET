@@ -1,8 +1,8 @@
 using System;
 using System.Text;
-using ReClassNET.Util.Conversion;
+using fartclassNET.Util.Conversion;
 
-namespace ReClassNET.Memory
+namespace fartclassNET.Memory
 {
 	public interface IRemoteMemoryWriter
 	{

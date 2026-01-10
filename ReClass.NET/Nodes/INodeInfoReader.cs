@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using System.Diagnostics.Contracts;
-using ReClassNET.Memory;
+using fartclassNET.Memory;
 
-namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	[ContractClass(typeof(NodeInfoReaderContract))]
 	public interface INodeInfoReader

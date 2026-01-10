@@ -1,15 +1,15 @@
-﻿using System;
+using System;
 using System.Diagnostics.Contracts;
 using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using ReClassNET.Input;
-using ReClassNET.Memory;
-using ReClassNET.MemoryScanner;
-using ReClassNET.UI;
+using fartclassNET.Input;
+using fartclassNET.Memory;
+using fartclassNET.MemoryScanner;
+using fartclassNET.UI;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public partial class InputCorrelatorForm : IconForm
 	{

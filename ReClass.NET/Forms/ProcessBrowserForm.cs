@@ -3,11 +3,11 @@ using System.Data;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
-using ReClassNET.Memory;
-using ReClassNET.Native;
-using ReClassNET.UI;
+using fartclassNET.Memory;
+using fartclassNET.Native;
+using fartclassNET.UI;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public partial class ProcessBrowserForm : IconForm
 	{

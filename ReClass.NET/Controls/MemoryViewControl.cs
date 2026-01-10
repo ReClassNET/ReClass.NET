@@ -4,13 +4,13 @@ using System.Diagnostics.Contracts;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
-using ReClassNET.Extensions;
-using ReClassNET.Memory;
-using ReClassNET.Nodes;
-using ReClassNET.UI;
-using ReClassNET.Util;
+using fartclassNET.Extensions;
+using fartclassNET.Memory;
+using fartclassNET.Nodes;
+using fartclassNET.UI;
+using fartclassNET.Util;
 
-namespace ReClassNET.Controls
+namespace fartclassNET.Controls
 {
 	public partial class MemoryViewControl : UserControl
 	{

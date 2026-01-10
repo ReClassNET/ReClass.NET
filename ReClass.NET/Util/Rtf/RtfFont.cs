@@ -1,4 +1,4 @@
-﻿namespace ReClassNET.Util.Rtf
+namespace fartclassNET.Util.Rtf
 {
 	public enum RtfFont
 	{

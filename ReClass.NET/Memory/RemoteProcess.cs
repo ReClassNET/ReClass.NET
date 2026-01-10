@@ -6,15 +6,15 @@ using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
-using ReClassNET.AddressParser;
-using ReClassNET.Core;
-using ReClassNET.Debugger;
-using ReClassNET.Extensions;
-using ReClassNET.Native;
-using ReClassNET.Symbols;
-using ReClassNET.Util.Conversion;
+using fartclassNET.AddressParser;
+using fartclassNET.Core;
+using fartclassNET.Debugger;
+using fartclassNET.Extensions;
+using fartclassNET.Native;
+using fartclassNET.Symbols;
+using fartclassNET.Util.Conversion;
 
-namespace ReClassNET.Memory
+namespace fartclassNET.Memory
 {
 	public delegate void RemoteProcessEvent(RemoteProcess sender);
 
@@ -197,7 +197,7 @@ namespace ReClassNET.Memory
 					if (objectLocatorPtr.MayBeValid())
 					{
 
-#if RECLASSNET64
+#if fartclassNET64
 						rtti = ReadRemoteRuntimeTypeInformation64(objectLocatorPtr);
 #else
 						rtti = ReadRemoteRuntimeTypeInformation32(objectLocatorPtr);

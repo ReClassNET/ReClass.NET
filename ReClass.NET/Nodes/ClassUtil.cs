@@ -1,9 +1,9 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Linq;
-using ReClassNET.Util;
+using fartclassNET.Util;
 
-namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	public class ClassUtil
 	{

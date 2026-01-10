@@ -1,6 +1,6 @@
 using System.Diagnostics.Contracts;
 
-namespace ReClassNET.MemoryScanner
+namespace fartclassNET.MemoryScanner
 {
 	internal class ScannerContext
 	{

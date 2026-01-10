@@ -1,9 +1,9 @@
-﻿using System;
+using System;
 using System.Diagnostics.Contracts;
 using System.Windows.Forms;
-using ReClassNET.UI;
+using fartclassNET.UI;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public partial class InputBytesForm : IconForm
 	{

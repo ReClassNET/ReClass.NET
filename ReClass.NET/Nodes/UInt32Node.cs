@@ -1,11 +1,11 @@
 using System.Drawing;
 using System.Globalization;
-using ReClassNET.Controls;
-using ReClassNET.Extensions;
-using ReClassNET.Memory;
-using ReClassNET.UI;
+using fartclassNET.Controls;
+using fartclassNET.Extensions;
+using fartclassNET.Memory;
+using fartclassNET.UI;
 
-namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	public class UInt32Node : BaseNumericNode
 	{

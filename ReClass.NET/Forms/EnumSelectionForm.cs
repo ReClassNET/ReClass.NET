@@ -3,18 +3,18 @@ using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Linq;
 using System.Windows.Forms;
-using ReClassNET.Project;
-using ReClassNET.UI;
+using fartclassNET.Project;
+using fartclassNET.UI;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public partial class EnumSelectionForm : IconForm
 	{
-		private readonly ReClassNetProject project;
+		private readonly fartclassNetProject project;
 
 		public EnumDescription SelectedItem => itemListBox.SelectedItem as EnumDescription;
 
-		public EnumSelectionForm(ReClassNetProject project)
+		public EnumSelectionForm(fartclassNetProject project)
 		{
 			Contract.Requires(project != null);
 

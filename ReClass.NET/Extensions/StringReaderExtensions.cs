@@ -1,6 +1,6 @@
-﻿using System.IO;
+using System.IO;
 
-namespace ReClassNET.Extensions
+namespace fartclassNET.Extensions
 {
 	public static class StringReaderExtension
 	{

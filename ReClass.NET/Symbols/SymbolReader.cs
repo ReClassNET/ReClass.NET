@@ -1,12 +1,12 @@
-﻿using System;
+using System;
 using System.Diagnostics.Contracts;
 using System.Text;
 using Dia2Lib;
-using ReClassNET.Extensions;
-using ReClassNET.Memory;
-using ReClassNET.Native;
+using fartclassNET.Extensions;
+using fartclassNET.Memory;
+using fartclassNET.Native;
 
-namespace ReClassNET.Symbols
+namespace fartclassNET.Symbols
 {
 	public class SymbolReader : IDisposable
 	{

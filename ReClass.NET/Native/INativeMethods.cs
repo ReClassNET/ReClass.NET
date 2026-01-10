@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using System.Diagnostics.Contracts;
 using System.Drawing;
 
-namespace ReClassNET.Native
+namespace fartclassNET.Native
 {
 	[ContractClass(typeof(NativeMethodsContract))]
 	internal interface INativeMethods

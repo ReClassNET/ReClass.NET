@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 
-namespace ReClassNET.MemoryScanner.Comparer
+namespace fartclassNET.MemoryScanner.Comparer
 {
 	public interface IComplexScanComparer : IScanComparer
 	{

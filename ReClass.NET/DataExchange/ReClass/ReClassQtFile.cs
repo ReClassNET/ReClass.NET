@@ -1,20 +1,20 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Linq;
 using System.Xml.Linq;
-using ReClassNET.DataExchange.ReClass.Legacy;
-using ReClassNET.Extensions;
-using ReClassNET.Logger;
-using ReClassNET.Nodes;
-using ReClassNET.Project;
+using fartclassNET.DataExchange.fartclass.Legacy;
+using fartclassNET.Extensions;
+using fartclassNET.Logger;
+using fartclassNET.Nodes;
+using fartclassNET.Project;
 
-namespace ReClassNET.DataExchange.ReClass
+namespace fartclassNET.DataExchange.fartclass
 {
-	public class ReClassQtFile : IReClassImport
+	public class fartclassQtFile : IfartclassImport
 	{
-		public const string FormatName = "ReClassQt File";
-		public const string FileExtension = ".reclassqt";
+		public const string FormatName = "fartclassQt File";
+		public const string FileExtension = ".fartclassqt";
 
 		private readonly Type[] typeMap = {
 			null,
@@ -41,9 +41,9 @@ namespace ReClassNET.DataExchange.ReClass
 			typeof(Vector2Node)
 		};
 
-		private readonly ReClassNetProject project;
+		private readonly fartclassNetProject project;
 
-		public ReClassQtFile(ReClassNetProject project)
+		public fartclassQtFile(fartclassNetProject project)
 		{
 			Contract.Requires(project != null);
 
@@ -88,7 +88,7 @@ namespace ReClassNET.DataExchange.ReClass
 			}
 		}
 
-		/// <summary>Parse a ReClassQT address string and transform it into a ReClass.NET formula.</summary>
+		/// <summary>Parse a fartclassQT address string and transform it into a fartclass.NET formula.</summary>
 		/// <param name="element">The class element.</param>
 		/// <returns>A string with an address formula.</returns>
 		private static string ParseAddressString(XElement element)

@@ -1,6 +1,6 @@
-﻿using System.Text;
+using System.Text;
 
-namespace ReClassNET.Extensions
+namespace fartclassNET.Extensions
 {
 	public static class StringBuilderExtensions
 	{

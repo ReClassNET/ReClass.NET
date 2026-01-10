@@ -1,7 +1,7 @@
 using System;
 using System.Runtime.InteropServices;
 
-namespace ReClassNET.Util.Conversion
+namespace fartclassNET.Util.Conversion
 {
 	public abstract class EndianBitConverter
 	{

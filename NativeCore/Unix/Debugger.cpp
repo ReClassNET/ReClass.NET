@@ -124,7 +124,7 @@ extern "C" bool RC_CallConv AwaitDebugEvent(DebugEvent* evt, int timeoutInMillis
 
 					// Copy registers.
 					auto& reg = evt->ExceptionInfo.Registers;
-#ifdef RECLASSNET64
+#ifdef fartclassNET64
 					reg.Rax = reinterpret_cast<RC_Pointer>(regs.rax);
 					reg.Rbx = reinterpret_cast<RC_Pointer>(regs.rbx);
 					reg.Rcx = reinterpret_cast<RC_Pointer>(regs.rcx);

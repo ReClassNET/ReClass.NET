@@ -1,6 +1,6 @@
-﻿using ReClassNET.Nodes;
+using fartclassNET.Nodes;
 
-namespace ReClassNET.DataExchange.ReClass.Legacy
+namespace fartclassNET.DataExchange.fartclass.Legacy
 {
 	public class ClassPointerArrayNode : BaseClassArrayNode
 	{

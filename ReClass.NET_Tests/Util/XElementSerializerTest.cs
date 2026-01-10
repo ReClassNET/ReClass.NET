@@ -1,11 +1,11 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using System.Drawing;
 using NFluent;
-using ReClassNET.Extensions;
-using ReClassNET.Util;
+using fartclassNET.Extensions;
+using fartclassNET.Util;
 using Xunit;
 
-namespace ReClass.NET_Tests.Util
+namespace fartclass.NET_Tests.Util
 {
 	public class XElementSerializerTest
 	{

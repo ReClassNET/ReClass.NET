@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.IO;
@@ -7,15 +7,15 @@ using System.Text;
 using System.Windows.Forms;
 using ColorCode;
 using ColorCode.Parsing;
-using ReClassNET.CodeGenerator;
-using ReClassNET.Extensions;
-using ReClassNET.Logger;
-using ReClassNET.Nodes;
-using ReClassNET.Project;
-using ReClassNET.UI;
-using ReClassNET.Util.Rtf;
+using fartclassNET.CodeGenerator;
+using fartclassNET.Extensions;
+using fartclassNET.Logger;
+using fartclassNET.Nodes;
+using fartclassNET.Project;
+using fartclassNET.UI;
+using fartclassNET.Util.Rtf;
 
-namespace ReClassNET.Forms
+namespace fartclassNET.Forms
 {
 	public partial class CodeForm : IconForm
 	{

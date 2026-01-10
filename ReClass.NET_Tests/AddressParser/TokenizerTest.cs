@@ -1,9 +1,9 @@
-﻿using System.IO;
+using System.IO;
 using NFluent;
-using ReClassNET.AddressParser;
+using fartclassNET.AddressParser;
 using Xunit;
 
-namespace ReClass.NET_Tests.AddressParser
+namespace fartclass.NET_Tests.AddressParser
 {
 	public class TokenizerTest
 	{

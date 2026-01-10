@@ -2,10 +2,10 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Linq;
-using ReClassNET.Extensions;
-using ReClassNET.Nodes;
+using fartclassNET.Extensions;
+using fartclassNET.Nodes;
 
-namespace ReClassNET.Memory
+namespace fartclassNET.Memory
 {
 	public class NodeDissector
 	{
@@ -65,7 +65,7 @@ namespace ReClassNET.Memory
 				return true;
 			}
 
-#if RECLASSNET64
+#if fartclassNET64
 			if (is8ByteAligned)
 			{
 				if (GuessPointerNode(data64.IntPtr, reader, out guessedNode))

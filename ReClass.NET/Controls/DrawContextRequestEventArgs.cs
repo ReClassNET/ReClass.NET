@@ -1,9 +1,9 @@
 using System;
-using ReClassNET.Memory;
-using ReClassNET.Nodes;
-using ReClassNET.UI;
+using fartclassNET.Memory;
+using fartclassNET.Nodes;
+using fartclassNET.UI;
 
-namespace ReClassNET.Controls
+namespace fartclassNET.Controls
 {
 	public class DrawContextRequestEventArgs : EventArgs
 	{

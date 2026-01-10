@@ -42,7 +42,7 @@ bool AreOperandsStatic(const _DInst &instruction, const int prefixLength)
 				continue;
 			}
 
-#ifdef RECLASSNET64
+#ifdef fartclassNET64
 			if (ops[i].index == R_RIP)
 			{
 				continue;
@@ -66,7 +66,7 @@ _CodeInfo CreateCodeInfo(const uint8_t* address, int length, const _OffsetType v
 	info.codeLen = length;
 	info.features = DF_NONE;
 
-#ifdef RECLASSNET64
+#ifdef fartclassNET64
 	info.dt = Decode64Bits;
 #else
 	info.dt = Decode32Bits;

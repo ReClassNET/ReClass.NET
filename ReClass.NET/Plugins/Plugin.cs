@@ -2,11 +2,11 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Drawing;
-using ReClassNET.CodeGenerator;
-using ReClassNET.DataExchange.ReClass;
-using ReClassNET.Nodes;
+using fartclassNET.CodeGenerator;
+using fartclassNET.DataExchange.fartclass;
+using fartclassNET.Nodes;
 
-namespace ReClassNET.Plugins
+namespace fartclassNET.Plugins
 {
 	public class Plugin
 	{

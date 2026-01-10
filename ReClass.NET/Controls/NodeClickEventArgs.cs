@@ -2,10 +2,10 @@ using System;
 using System.Diagnostics.Contracts;
 using System.Drawing;
 using System.Windows.Forms;
-using ReClassNET.Memory;
-using ReClassNET.Nodes;
+using fartclassNET.Memory;
+using fartclassNET.Nodes;
 
-namespace ReClassNET.Controls
+namespace fartclassNET.Controls
 {
 	public class NodeClickEventArgs : EventArgs
 	{

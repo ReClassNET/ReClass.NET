@@ -1,10 +1,10 @@
 using System;
 using System.Drawing;
 using System.Linq;
-using ReClassNET.Controls;
-using ReClassNET.UI;
+using fartclassNET.Controls;
+using fartclassNET.UI;
 
-namespace ReClassNET.Nodes
+namespace fartclassNET.Nodes
 {
 	public class UnionNode : BaseContainerNode
 	{
