@@ -26,6 +26,10 @@ namespace ReClassNET
 
 		public bool HighlightChangedValues { get; set; } = true;
 
+		public string MonoSpaceFontName { get; set; } = "Courier New";
+
+		public int MonoSpaceFontSize { get; set; } = 13;
+
 		public Encoding RawDataEncoding { get; set; } = Encoding.GetEncoding(1252); /* Windows-1252 */
 
 		// Comment Drawing Settings

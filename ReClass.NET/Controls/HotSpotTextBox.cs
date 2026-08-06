@@ -20,10 +20,10 @@ namespace ReClassNET.Controls
 			get => font;
 			set
 			{
-				if (font != value)
-				{
-					font = value;
+				font = value;
 
+				if (font?.Font != null)
+				{
 					base.Font = font.Font;
 				}
 			}

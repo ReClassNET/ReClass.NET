@@ -1,5 +1,7 @@
 using System;
 using System.Diagnostics.Contracts;
+using System.Drawing;
+using System.Linq;
 using System.Windows.Forms;
 using ReClassNET.Controls;
 using ReClassNET.Extensions;
@@ -106,6 +108,48 @@ namespace ReClassNET.Forms
 			SetBinding(showPluginInfoCheckBox, nameof(CheckBox.Checked), settings, nameof(Settings.ShowCommentPluginInfo));
 			SetBinding(runAsAdminCheckBox, nameof(CheckBox.Checked), settings, nameof(Settings.RunAsAdmin));
 			SetBinding(randomizeWindowTitleCheckBox, nameof(CheckBox.Checked), settings, nameof(Settings.RandomizeWindowTitle));
+
+			var fontNames = FontFamily.Families
+				.Where(f => f.IsStyleAvailable(FontStyle.Regular))
+				.Select(f => f.Name)
+				.OrderBy(n => n)
+				.ToArray();
+			monoSpaceFontComboBox.Items.AddRange(fontNames);
+			if (!string.IsNullOrEmpty(settings.MonoSpaceFontName) && monoSpaceFontComboBox.Items.Contains(settings.MonoSpaceFontName))
+			{
+				monoSpaceFontComboBox.SelectedItem = settings.MonoSpaceFontName;
+			}
+			else if (monoSpaceFontComboBox.Items.Contains("Courier New"))
+			{
+				monoSpaceFontComboBox.SelectedItem = "Courier New";
+			}
+			else if (monoSpaceFontComboBox.Items.Count > 0)
+			{
+				monoSpaceFontComboBox.SelectedIndex = 0;
+			}
+			if (monoSpaceFontComboBox.SelectedItem is string selectedFont)
+			{
+				settings.MonoSpaceFontName = selectedFont;
+			}
+			monoSpaceFontComboBox.SelectedIndexChanged += (_, __) =>
+			{
+				if (monoSpaceFontComboBox.SelectedItem is string fontName)
+				{
+					settings.MonoSpaceFontName = fontName;
+					Program.UpdateMonoSpaceFont();
+				}
+			};
+
+			monoSpaceFontSizeNumericUpDown.Value = Math.Min(
+				monoSpaceFontSizeNumericUpDown.Maximum,
+				Math.Max(monoSpaceFontSizeNumericUpDown.Minimum, settings.MonoSpaceFontSize)
+			);
+			settings.MonoSpaceFontSize = (int)monoSpaceFontSizeNumericUpDown.Value;
+			monoSpaceFontSizeNumericUpDown.ValueChanged += (_, __) =>
+			{
+				settings.MonoSpaceFontSize = (int)monoSpaceFontSizeNumericUpDown.Value;
+				Program.UpdateMonoSpaceFont();
+			};
 		}
 
 		private void SetColorBindings()
