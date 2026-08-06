@@ -44,6 +44,8 @@ namespace ReClassNET.Util
 					XElementSerializer.TryRead(display, nameof(settings.ShowNodeOffset), e => settings.ShowNodeOffset = XElementSerializer.ToBool(e));
 					XElementSerializer.TryRead(display, nameof(settings.ShowNodeText), e => settings.ShowNodeText = XElementSerializer.ToBool(e));
 					XElementSerializer.TryRead(display, nameof(settings.HighlightChangedValues), e => settings.HighlightChangedValues = XElementSerializer.ToBool(e));
+					XElementSerializer.TryRead(display, nameof(settings.MonoSpaceFontName), e => settings.MonoSpaceFontName = XElementSerializer.ToString(e));
+					XElementSerializer.TryRead(display, nameof(settings.MonoSpaceFontSize), e => settings.MonoSpaceFontSize = XElementSerializer.ToInt(e));
 					XElementSerializer.TryRead(display, nameof(settings.ShowCommentFloat), e => settings.ShowCommentFloat = XElementSerializer.ToBool(e));
 					XElementSerializer.TryRead(display, nameof(settings.ShowCommentInteger), e => settings.ShowCommentInteger = XElementSerializer.ToBool(e));
 					XElementSerializer.TryRead(display, nameof(settings.ShowCommentPointer), e => settings.ShowCommentPointer = XElementSerializer.ToBool(e));
@@ -115,6 +117,8 @@ namespace ReClassNET.Util
 						XElementSerializer.ToXml(nameof(settings.ShowNodeOffset), settings.ShowNodeOffset),
 						XElementSerializer.ToXml(nameof(settings.ShowNodeText), settings.ShowNodeText),
 						XElementSerializer.ToXml(nameof(settings.HighlightChangedValues), settings.HighlightChangedValues),
+						XElementSerializer.ToXml(nameof(settings.MonoSpaceFontName), settings.MonoSpaceFontName),
+						XElementSerializer.ToXml(nameof(settings.MonoSpaceFontSize), settings.MonoSpaceFontSize),
 						XElementSerializer.ToXml(nameof(settings.ShowCommentFloat), settings.ShowCommentFloat),
 						XElementSerializer.ToXml(nameof(settings.ShowCommentInteger), settings.ShowCommentInteger),
 						XElementSerializer.ToXml(nameof(settings.ShowCommentPointer), settings.ShowCommentPointer),

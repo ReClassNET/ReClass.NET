@@ -97,6 +97,11 @@ namespace ReClassNET.Forms
 			pluginManager = new PluginManager(new DefaultPluginHost(this, Program.RemoteProcess, Program.Logger));
 		}
 
+		public void RefreshMemoryViewFont()
+		{
+			memoryViewControl.RefreshFont();
+		}
+
 		protected override void OnLoad(EventArgs e)
 		{
 			base.OnLoad(e);

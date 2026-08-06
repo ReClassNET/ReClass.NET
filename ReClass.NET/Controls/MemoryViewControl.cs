@@ -88,6 +88,17 @@ namespace ReClassNET.Controls
 			memoryPreviewPopUp = new MemoryPreviewPopUp(font);
 		}
 
+		public void RefreshFont()
+		{
+			if (Program.DesignMode)
+			{
+				return;
+			}
+
+			hotSpotEditBox.Font = font;
+			Invalidate();
+		}
+
 		protected override void OnPaint(PaintEventArgs e)
 		{
 			base.OnPaint(e);

@@ -51,13 +51,6 @@ namespace ReClassNET
 				// ignored
 			}
 
-			MonoSpaceFont = new FontEx
-			{
-				Font = new Font("Courier New", DpiUtil.ScaleIntX(13), GraphicsUnit.Pixel),
-				Width = DpiUtil.ScaleIntX(8),
-				Height = DpiUtil.ScaleIntY(16)
-			};
-
 			NativeMethods.EnableDebugPrivileges();
 
 			Application.EnableVisualStyles();
@@ -67,6 +60,8 @@ namespace ReClassNET
 
 			Settings = SettingsSerializer.Load();
 			Logger = new GuiLogger();
+
+			UpdateMonoSpaceFont();
 
 			if (!NativeMethods.IsUnix() && Settings.RunAsAdmin && !WinUtil.IsAdministrator)
 			{
@@ -97,6 +92,48 @@ namespace ReClassNET
 #endif
 
 			SettingsSerializer.Save(Settings);
+		}
+
+		/// <summary>Creates or updates the monospace font used by the memory view from <see cref="Settings"/>.</summary>
+		public static void UpdateMonoSpaceFont()
+		{
+			var fontName = string.IsNullOrWhiteSpace(Settings?.MonoSpaceFontName) ? "Courier New" : Settings.MonoSpaceFontName;
+			var fontSize = Settings?.MonoSpaceFontSize > 0 ? Settings.MonoSpaceFontSize : 13;
+
+			Font font;
+			try
+			{
+				font = new Font(fontName, DpiUtil.ScaleIntX(fontSize), GraphicsUnit.Pixel);
+			}
+			catch
+			{
+				font = new Font(FontFamily.GenericMonospace, DpiUtil.ScaleIntX(fontSize), GraphicsUnit.Pixel);
+			}
+
+			int width;
+			int height;
+			using (var bitmap = new Bitmap(1, 1))
+			using (var g = Graphics.FromImage(bitmap))
+			{
+				var charSize = g.MeasureString("X", font, int.MaxValue, StringFormat.GenericTypographic);
+				width = Math.Max(1, (int)Math.Ceiling(charSize.Width));
+				height = Math.Max(1, (int)Math.Ceiling(font.GetHeight(g)));
+			}
+
+			var previous = MonoSpaceFont?.Font;
+
+			if (MonoSpaceFont == null)
+			{
+				MonoSpaceFont = new FontEx();
+			}
+
+			MonoSpaceFont.Font = font;
+			MonoSpaceFont.Width = width;
+			MonoSpaceFont.Height = height;
+
+			previous?.Dispose();
+
+			MainForm?.RefreshMemoryViewFont();
 		}
 
 		/// <summary>Shows the exception in a special form.</summary>

@@ -37,10 +37,10 @@ namespace ReClassNET.Nodes
 			x = AddIcon(context, x, y, icon, HotSpot.NoneId, HotSpotType.None);
 			x = AddAddressOffset(context, x, y);
 
-			x = AddText(context, x, y, context.Settings.TypeColor, HotSpot.NoneId, type) + context.Font.Width;
+			x = AddText(context, x, y, context.Settings.TypeColor, HotSpot.NoneId, type.PadRight(6)) + context.Font.Width;
 			if (!IsWrapped)
 			{
-				x = AddText(context, x, y, context.Settings.NameColor, HotSpot.NameId, Name) + context.Font.Width;
+				x = AddText(context, x, y, context.Settings.NameColor, HotSpot.NameId, Name.PadRight(12)) + context.Font.Width;
 			}
 			x = AddText(context, x, y, context.Settings.NameColor, HotSpot.NoneId, "=") + context.Font.Width;
 			x = AddText(context, x, y, context.Settings.ValueColor, 0, value) + context.Font.Width;

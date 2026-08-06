@@ -45,6 +45,10 @@ namespace ReClassNET.Forms
             this.showIntegerCheckBox = new System.Windows.Forms.CheckBox();
             this.showFloatCheckBox = new System.Windows.Forms.CheckBox();
             this.displayGroupBox = new System.Windows.Forms.GroupBox();
+            this.monoSpaceFontSizeNumericUpDown = new System.Windows.Forms.NumericUpDown();
+            this.monoSpaceFontSizeLabel = new System.Windows.Forms.Label();
+            this.monoSpaceFontComboBox = new System.Windows.Forms.ComboBox();
+            this.monoSpaceFontLabel = new System.Windows.Forms.Label();
             this.randomizeWindowTitleCheckBox = new System.Windows.Forms.CheckBox();
             this.runAsAdminCheckBox = new System.Windows.Forms.CheckBox();
             this.highlightChangedValuesCheckBox = new System.Windows.Forms.CheckBox();
@@ -136,6 +140,7 @@ namespace ReClassNET.Forms
             this.fileAssociationGroupBox.SuspendLayout();
             this.commentsGroupBox.SuspendLayout();
             this.displayGroupBox.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.monoSpaceFontSizeNumericUpDown)).BeginInit();
             this.colorsSettingTabPage.SuspendLayout();
             this.nodeColorGroupBox.SuspendLayout();
             this.typeDefinitionsSettingsTabPage.SuspendLayout();
@@ -150,7 +155,7 @@ namespace ReClassNET.Forms
             this.settingsTabControl.Location = new System.Drawing.Point(12, 60);
             this.settingsTabControl.Name = "settingsTabControl";
             this.settingsTabControl.SelectedIndex = 0;
-            this.settingsTabControl.Size = new System.Drawing.Size(562, 355);
+            this.settingsTabControl.Size = new System.Drawing.Size(562, 395);
             this.settingsTabControl.TabIndex = 1;
             // 
             // generalSettingsTabPage
@@ -162,7 +167,7 @@ namespace ReClassNET.Forms
             this.generalSettingsTabPage.Location = new System.Drawing.Point(4, 22);
             this.generalSettingsTabPage.Name = "generalSettingsTabPage";
             this.generalSettingsTabPage.Padding = new System.Windows.Forms.Padding(3);
-            this.generalSettingsTabPage.Size = new System.Drawing.Size(554, 329);
+            this.generalSettingsTabPage.Size = new System.Drawing.Size(554, 369);
             this.generalSettingsTabPage.TabIndex = 0;
             this.generalSettingsTabPage.Text = "General";
             this.generalSettingsTabPage.UseVisualStyleBackColor = true;
@@ -172,7 +177,7 @@ namespace ReClassNET.Forms
             this.fileAssociationGroupBox.Controls.Add(this.removeAssociationButton);
             this.fileAssociationGroupBox.Controls.Add(this.createAssociationButton);
             this.fileAssociationGroupBox.Controls.Add(this.associationInfoLabel);
-            this.fileAssociationGroupBox.Location = new System.Drawing.Point(6, 231);
+            this.fileAssociationGroupBox.Location = new System.Drawing.Point(6, 275);
             this.fileAssociationGroupBox.Name = "fileAssociationGroupBox";
             this.fileAssociationGroupBox.Size = new System.Drawing.Size(542, 85);
             this.fileAssociationGroupBox.TabIndex = 4;
@@ -298,6 +303,10 @@ namespace ReClassNET.Forms
             // 
             // displayGroupBox
             // 
+            this.displayGroupBox.Controls.Add(this.monoSpaceFontSizeNumericUpDown);
+            this.displayGroupBox.Controls.Add(this.monoSpaceFontSizeLabel);
+            this.displayGroupBox.Controls.Add(this.monoSpaceFontComboBox);
+            this.displayGroupBox.Controls.Add(this.monoSpaceFontLabel);
             this.displayGroupBox.Controls.Add(this.randomizeWindowTitleCheckBox);
             this.displayGroupBox.Controls.Add(this.runAsAdminCheckBox);
             this.displayGroupBox.Controls.Add(this.highlightChangedValuesCheckBox);
@@ -306,10 +315,59 @@ namespace ReClassNET.Forms
             this.displayGroupBox.Controls.Add(this.showNodeAddressCheckBox);
             this.displayGroupBox.Location = new System.Drawing.Point(283, 39);
             this.displayGroupBox.Name = "displayGroupBox";
-            this.displayGroupBox.Size = new System.Drawing.Size(265, 160);
+            this.displayGroupBox.Size = new System.Drawing.Size(265, 230);
             this.displayGroupBox.TabIndex = 2;
             this.displayGroupBox.TabStop = false;
             this.displayGroupBox.Text = "Display";
+            // 
+            // monoSpaceFontSizeNumericUpDown
+            // 
+            this.monoSpaceFontSizeNumericUpDown.Location = new System.Drawing.Point(70, 183);
+            this.monoSpaceFontSizeNumericUpDown.Minimum = new decimal(new int[] {
+            6,
+            0,
+            0,
+            0});
+            this.monoSpaceFontSizeNumericUpDown.Maximum = new decimal(new int[] {
+            48,
+            0,
+            0,
+            0});
+            this.monoSpaceFontSizeNumericUpDown.Name = "monoSpaceFontSizeNumericUpDown";
+            this.monoSpaceFontSizeNumericUpDown.Size = new System.Drawing.Size(185, 20);
+            this.monoSpaceFontSizeNumericUpDown.TabIndex = 9;
+            this.monoSpaceFontSizeNumericUpDown.Value = new decimal(new int[] {
+            13,
+            0,
+            0,
+            0});
+            // 
+            // monoSpaceFontSizeLabel
+            // 
+            this.monoSpaceFontSizeLabel.AutoSize = true;
+            this.monoSpaceFontSizeLabel.Location = new System.Drawing.Point(6, 185);
+            this.monoSpaceFontSizeLabel.Name = "monoSpaceFontSizeLabel";
+            this.monoSpaceFontSizeLabel.Size = new System.Drawing.Size(30, 13);
+            this.monoSpaceFontSizeLabel.TabIndex = 8;
+            this.monoSpaceFontSizeLabel.Text = "Size:";
+            // 
+            // monoSpaceFontComboBox
+            // 
+            this.monoSpaceFontComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.monoSpaceFontComboBox.FormattingEnabled = true;
+            this.monoSpaceFontComboBox.Location = new System.Drawing.Point(70, 156);
+            this.monoSpaceFontComboBox.Name = "monoSpaceFontComboBox";
+            this.monoSpaceFontComboBox.Size = new System.Drawing.Size(185, 21);
+            this.monoSpaceFontComboBox.TabIndex = 7;
+            // 
+            // monoSpaceFontLabel
+            // 
+            this.monoSpaceFontLabel.AutoSize = true;
+            this.monoSpaceFontLabel.Location = new System.Drawing.Point(6, 159);
+            this.monoSpaceFontLabel.Name = "monoSpaceFontLabel";
+            this.monoSpaceFontLabel.Size = new System.Drawing.Size(31, 13);
+            this.monoSpaceFontLabel.TabIndex = 6;
+            this.monoSpaceFontLabel.Text = "Font:";
             // 
             // randomizeWindowTitleCheckBox
             // 
@@ -1116,7 +1174,7 @@ namespace ReClassNET.Forms
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(586, 427);
+            this.ClientSize = new System.Drawing.Size(586, 467);
             this.Controls.Add(this.bannerBox);
             this.Controls.Add(this.settingsTabControl);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
@@ -1134,6 +1192,7 @@ namespace ReClassNET.Forms
             this.commentsGroupBox.PerformLayout();
             this.displayGroupBox.ResumeLayout(false);
             this.displayGroupBox.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.monoSpaceFontSizeNumericUpDown)).EndInit();
             this.colorsSettingTabPage.ResumeLayout(false);
             this.colorsSettingTabPage.PerformLayout();
             this.nodeColorGroupBox.ResumeLayout(false);
@@ -1152,6 +1211,10 @@ namespace ReClassNET.Forms
 		private System.Windows.Forms.TabPage typeDefinitionsSettingsTabPage;
 		private System.Windows.Forms.CheckBox stayOnTopCheckBox;
 		private System.Windows.Forms.GroupBox displayGroupBox;
+		private System.Windows.Forms.NumericUpDown monoSpaceFontSizeNumericUpDown;
+		private System.Windows.Forms.Label monoSpaceFontSizeLabel;
+		private System.Windows.Forms.ComboBox monoSpaceFontComboBox;
+		private System.Windows.Forms.Label monoSpaceFontLabel;
 		private System.Windows.Forms.CheckBox showNodeAddressCheckBox;
 		private System.Windows.Forms.CheckBox showTextCheckBox;
 		private System.Windows.Forms.CheckBox showNodeOffsetCheckBox;
